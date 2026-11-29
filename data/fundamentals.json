@@ -2660,12 +2660,12 @@
 "industry": "Software - Infrastructure"
 },
 "EASEMYTRIP.NS": {
-"updated": "2026-11-22",
+"updated": "2026-11-29",
 "v": 2,
 "fin_currency": "INR",
 "name": "Easy Trip Planners Limited",
-"mcap_cr": 2442.5916416,
-"rev_ttm_cr": 598.848,
+"mcap_cr": 2410.7132928,
+"rev_ttm_cr": 596.2639872,
 "sector": "Consumer Cyclical",
 "industry": "Travel Services"
 },
@@ -11238,11 +11238,11 @@
 "industry": "Auto Parts"
 },
 "AAVAS.NS": {
-"updated": "2026-11-22",
+"updated": "2026-11-29",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aavas Financiers Limited",
-"mcap_cr": 8801.841152,
+"mcap_cr": 8843.7972992,
 "rev_ttm_cr": 1648.257024,
 "sector": "Financial Services",
 "industry": "Mortgage Finance"
