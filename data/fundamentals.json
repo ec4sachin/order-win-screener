@@ -1,10 +1,10 @@
 {
 "3IINFOLTD.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "3i Infotech Limited",
-"mcap_cr": 382.4261888,
+"mcap_cr": 370.3910656,
 "rev_ttm_cr": 707.8700032,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -30,21 +30,21 @@
 "industry": "Engineering & Construction"
 },
 "AARON.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aaron Industries Limited",
-"mcap_cr": 263.8837248,
+"mcap_cr": 275.2157696,
 "rev_ttm_cr": 102.0795008,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "AARTECH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aartech Solonics Limited",
-"mcap_cr": 140.8063104,
+"mcap_cr": 132.9907968,
 "rev_ttm_cr": 43.5158016,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
@@ -60,11 +60,11 @@
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "AARTIIND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aarti Industries Limited",
-"mcap_cr": 16299.7846016,
+"mcap_cr": 15811.8969344,
 "rev_ttm_cr": 10565.1003392,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -80,12 +80,12 @@
 "industry": "Specialty Chemicals"
 },
 "AARVI.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aarvi Encon Limited",
-"mcap_cr": 183.1019776,
-"rev_ttm_cr": 671.251712,
+"mcap_cr": 182.8050944,
+"rev_ttm_cr": 672.88192,
 "sector": "Industrials",
 "industry": "Staffing & Employment Services"
 },
@@ -100,11 +100,11 @@
 "industry": "Textile Manufacturing"
 },
 "ABB.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "ABB India Limited",
-"mcap_cr": 145549.2562944,
+"mcap_cr": 154968.588288,
 "rev_ttm_cr": 14603.1394816,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -120,7 +120,7 @@
 "industry": "Financial Conglomerates"
 },
 "ABCOTS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "ABC Industries India Ltd",
@@ -130,11 +130,11 @@
 "industry": "Textile Manufacturing"
 },
 "ABDL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Allied Blenders and Distillers Limited",
-"mcap_cr": 22456.5280768,
+"mcap_cr": 24175.3473024,
 "rev_ttm_cr": 4136.6499328,
 "sector": "Consumer Defensive",
 "industry": "Beverages - Wineries & Distilleries"
@@ -150,11 +150,11 @@
 "industry": "Apparel Manufacturing"
 },
 "ABINFRA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "A B Infrabuild Limited",
-"mcap_cr": 831.0649856,
+"mcap_cr": 879.6130304,
 "rev_ttm_cr": 308.8217088,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -210,11 +210,11 @@
 "industry": "Chemicals"
 },
 "ACMESOLAR.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "ACME Solar Holdings Limited",
-"mcap_cr": 29058.3314432,
+"mcap_cr": 30625.6150528,
 "rev_ttm_cr": 2789.1580928,
 "sector": "Utilities",
 "industry": "Utilities - Renewable"
@@ -230,11 +230,11 @@
 "industry": "Specialty Chemicals"
 },
 "ADANIENSOL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Adani Energy Solutions Limited",
-"mcap_cr": 179774.3050752,
+"mcap_cr": 162518.4272384,
 "rev_ttm_cr": 33959.5395072,
 "sector": "Utilities",
 "industry": "Utilities - Independent Power Producers"
@@ -260,21 +260,21 @@
 "industry": "Utilities - Renewable"
 },
 "ADANIPORTS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Adani Ports and Special Economic Zone Limited",
-"mcap_cr": 442129.7635328,
+"mcap_cr": 427154.0011008,
 "rev_ttm_cr": 42603.3709056,
 "sector": "Industrials",
 "industry": "Marine Shipping"
 },
 "ADANIPOWER.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Adani Power Limited",
-"mcap_cr": 400928.800768,
+"mcap_cr": 388008.0637952,
 "rev_ttm_cr": 65015.1002112,
 "sector": "Utilities",
 "industry": "Utilities - Independent Power Producers"
@@ -290,31 +290,31 @@
 "industry": "Specialty Industrial Machinery"
 },
 "ADROITINFO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Adroit Infotech Limited",
-"mcap_cr": 94.7792512,
+"mcap_cr": 90.0824256,
 "rev_ttm_cr": 57.6620992,
 "sector": "Technology",
 "industry": "Information Technology Services"
 },
 "ADVAIT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Advait Energy Transitions Limited",
-"mcap_cr": 1999.3522176,
+"mcap_cr": 2034.8966912,
 "rev_ttm_cr": 839.4342912,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "ADVANCE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Advance Agrolife Limited",
-"mcap_cr": 760.5000704,
+"mcap_cr": 754.3286272,
 "rev_ttm_cr": 874.0740096,
 "sector": "Basic Materials",
 "industry": "Agricultural Inputs"
@@ -330,11 +330,11 @@
 "industry": "Lodging"
 },
 "AEQUS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aequs Limited",
-"mcap_cr": 14691.6524032,
+"mcap_cr": 14683.7946368,
 "rev_ttm_cr": 1497.9009536,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
@@ -350,31 +350,31 @@
 "industry": "Specialty Industrial Machinery"
 },
 "AEROFLEX.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aeroflex Industries Limited",
-"mcap_cr": 6140.809216,
+"mcap_cr": 6479.5758592,
 "rev_ttm_cr": 599.4672128,
 "sector": "Industrials",
 "industry": "Metal Fabrication"
 },
 "AFCONS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Afcons Infrastructure Limited",
-"mcap_cr": 8099.3533952,
+"mcap_cr": 7943.04512,
 "rev_ttm_cr": 10895.859712,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "AFFORDABLE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Affordable Robotic & Automation Limited",
-"mcap_cr": 243.13728,
+"mcap_cr": 275.7515008,
 "rev_ttm_cr": 123.2269056,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -390,22 +390,22 @@
 "industry": "Capital Markets"
 },
 "AGARIND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Agarwal Industrial Corporation Limited",
-"mcap_cr": 593.4502912,
+"mcap_cr": 602.2753792,
 "rev_ttm_cr": 1555.7103616,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
 },
 "AGASTYAEN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Agastya Energy and Infrastructure Limited",
-"mcap_cr": 121.659584,
-"rev_ttm_cr": 155.8589056,
+"mcap_cr": 112.2573184,
+"rev_ttm_cr": 118.0083968,
 "sector": "Basic Materials",
 "industry": "Chemicals"
 },
@@ -420,11 +420,11 @@
 "industry": "Building Products & Equipment"
 },
 "AHLUCONT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ahluwalia Contracts (India) Limited",
-"mcap_cr": 3410.671616,
+"mcap_cr": 3620.3425792,
 "rev_ttm_cr": 4972.5587456,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -440,21 +440,21 @@
 "industry": "Capital Markets"
 },
 "AJOONI.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ajooni Biotech Limited",
-"mcap_cr": 50.6396192,
+"mcap_cr": 51.328592,
 "rev_ttm_cr": 248.0269056,
 "sector": "Consumer Defensive",
 "industry": "Packaged Foods"
 },
 "AKASH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Akash Infra-Projects Limited",
-"mcap_cr": 39.761856,
+"mcap_cr": 39.8293056,
 "rev_ttm_cr": 110.3229952,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -510,11 +510,11 @@
 "industry": "Specialty Business Services"
 },
 "ALMONDZ.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Almondz Global Securities Limited",
-"mcap_cr": 338.4563968,
+"mcap_cr": 349.1645952,
 "rev_ttm_cr": 185.6180992,
 "sector": "Financial Services",
 "industry": "Capital Markets"
@@ -570,11 +570,11 @@
 "industry": "Paper & Paper Products"
 },
 "ANGELONE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Angel One Limited",
-"mcap_cr": 30839.5343872,
+"mcap_cr": 35286.9351424,
 "rev_ttm_cr": 5157.1941376,
 "sector": "Financial Services",
 "industry": "Capital Markets"
@@ -590,11 +590,11 @@
 "industry": "Food Distribution"
 },
 "ANNU.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "ANNU PROJECTS LIMITED",
-"mcap_cr": 248.610176,
+"mcap_cr": 260.5953536,
 "rev_ttm_cr": 241.248,
 "sector": "Industrials",
 "industry": "Infrastructure Operations"
@@ -620,11 +620,11 @@
 "industry": "Oil & Gas E&P"
 },
 "ANURAS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Anupam Rasayan India Ltd",
-"mcap_cr": 14955.3152,
+"mcap_cr": 15419.8228992,
 "rev_ttm_cr": 2609.1440128,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -670,21 +670,21 @@
 "industry": "Auto Parts"
 },
 "APOLSINHOT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Apollo Sindoori Hotels Limited",
-"mcap_cr": 303.9867648,
+"mcap_cr": 312.3600384,
 "rev_ttm_cr": 717.6361984,
 "sector": "Industrials",
 "industry": "Specialty Business Services"
 },
 "APTECHT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aptech Limited",
-"mcap_cr": 490.5878528,
+"mcap_cr": 472.8969728,
 "rev_ttm_cr": 529.542912,
 "sector": "Consumer Defensive",
 "industry": "Education & Training Services"
@@ -710,21 +710,21 @@
 "industry": "Electrical Equipment & Parts"
 },
 "ARFIN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Arfin India Limited",
-"mcap_cr": 1540.604928,
+"mcap_cr": 1589.8720256,
 "rev_ttm_cr": 877.1477504,
 "sector": "Basic Materials",
 "industry": "Aluminum"
 },
 "ARIS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Arisinfra Solutions Limited",
-"mcap_cr": 1364.3213824,
+"mcap_cr": 1548.3575296,
 "rev_ttm_cr": 1212.7190016,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -760,7 +760,7 @@
 "industry": "Financial Conglomerates"
 },
 "ARSSINFRA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "ARSS Infrastructure Projects Limited",
@@ -800,31 +800,31 @@
 "industry": "Other Industrial Metals & Mining"
 },
 "ASHIANA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ashiana Housing Limited",
-"mcap_cr": 3580.6953472,
+"mcap_cr": 3603.3134592,
 "rev_ttm_cr": 1367.6325888,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
 },
 "ASHOKA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ashoka Buildcon Limited",
-"mcap_cr": 3272.6714368,
+"mcap_cr": 3237.8615808,
 "rev_ttm_cr": 6785.8632704,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "ASIANENE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Asian Energy Services Limited",
-"mcap_cr": 1734.0936192,
+"mcap_cr": 1665.4792704,
 "rev_ttm_cr": 1111.5423744,
 "sector": "Energy",
 "industry": "Oil & Gas Equipment & Services"
@@ -870,12 +870,12 @@
 "industry": "Auto Parts"
 },
 "ASMS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Avio Smart Market Stack Limited",
-"mcap_cr": 162.339392,
-"rev_ttm_cr": 107.0929984,
+"mcap_cr": 149.5471744,
+"rev_ttm_cr": 108.5869056,
 "sector": "Technology",
 "industry": "Information Technology Services"
 },
@@ -890,41 +890,41 @@
 "industry": "Medical Care Facilities"
 },
 "ASTRAMICRO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Astra Microwave Products Limited",
-"mcap_cr": 15412.4238848,
+"mcap_cr": 16542.26944,
 "rev_ttm_cr": 1187.9555072,
 "sector": "Technology",
 "industry": "Communication Equipment"
 },
 "ASTRAZEN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "AstraZeneca Pharma India Limited",
-"mcap_cr": 15362.5001984,
+"mcap_cr": 15458.7496448,
 "rev_ttm_cr": 2602.070016,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "ASTRON.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Astron Paper & Board Mill Limited",
-"mcap_cr": 12.76082,
+"mcap_cr": 12.3354584,
 "rev_ttm_cr": 2.7928,
 "sector": "Basic Materials",
 "industry": "Paper & Paper Products"
 },
 "ATALREAL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Atal Realtech Limited",
-"mcap_cr": 174.1981312,
+"mcap_cr": 174.0742272,
 "rev_ttm_cr": 124.3922048,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -950,27 +950,27 @@
 "industry": "Utilities - Regulated Gas"
 },
 "ATLANTAELE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Atlanta Electricals Limited",
-"mcap_cr": 11035.4341888,
+"mcap_cr": 11170.0033536,
 "rev_ttm_cr": 2075.8573056,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
 "ATULAUTO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Atul Auto Limited",
-"mcap_cr": 1086.7401728,
+"mcap_cr": 1114.35264,
 "rev_ttm_cr": 953.9099648,
 "sector": "Consumer Cyclical",
 "industry": "Auto Manufacturers"
 },
 "AURIGROW.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Auri Grow India Limited",
@@ -980,21 +980,21 @@
 "industry": "Electrical Equipment & Parts"
 },
 "AURIONPRO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aurionpro Solutions Limited",
-"mcap_cr": 3069.2329472,
+"mcap_cr": 3102.9424128,
 "rev_ttm_cr": 1489.6429056,
 "sector": "Technology",
 "industry": "Software - Application"
 },
 "AUROPHARMA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aurobindo Pharma Limited",
-"mcap_cr": 103366.6428928,
+"mcap_cr": 106905.2198912,
 "rev_ttm_cr": 36912.8800256,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
@@ -1010,21 +1010,21 @@
 "industry": "Auto Parts"
 },
 "AVANTEL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Avantel Limited",
-"mcap_cr": 3946.24,
+"mcap_cr": 3990.3588352,
 "rev_ttm_cr": 260.3836928,
 "sector": "Technology",
 "industry": "Communication Equipment"
 },
 "AVONMORE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Avonmore Capital & Management Services Limited",
-"mcap_cr": 315.2003584,
+"mcap_cr": 310.6853888,
 "rev_ttm_cr": 194.7932032,
 "sector": "Financial Services",
 "industry": "Capital Markets"
@@ -1040,31 +1040,31 @@
 "industry": "Rental & Leasing Services"
 },
 "AWHCL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Antony Waste Handling Cell Limited",
-"mcap_cr": 855.4061312,
+"mcap_cr": 857.6758272,
 "rev_ttm_cr": 1130.4264704,
 "sector": "Industrials",
 "industry": "Waste Management"
 },
 "AXISCADES.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "AXISCADES Technologies Limited",
-"mcap_cr": 7982.71488,
+"mcap_cr": 8217.9792896,
 "rev_ttm_cr": 1293.3673984,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "AZAD.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Azad Engineering Limited",
-"mcap_cr": 14787.280896,
+"mcap_cr": 15755.362304,
 "rev_ttm_cr": 683.7919744,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -1110,11 +1110,11 @@
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "BAJEL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bajel Projects Limited",
-"mcap_cr": 1806.1449216,
+"mcap_cr": 1751.3043968,
 "rev_ttm_cr": 2651.0983168,
 "sector": "Utilities",
 "industry": "Utilities - Regulated Electric"
@@ -1170,21 +1170,21 @@
 "industry": "Conglomerates"
 },
 "BALRAMCHIN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Balrampur Chini Mills Limited",
-"mcap_cr": 13105.9171328,
+"mcap_cr": 14160.9500672,
 "rev_ttm_cr": 6571.1828992,
 "sector": "Consumer Defensive",
 "industry": "Confectioners"
 },
 "BALUFORGE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Balu Forge Industries Limited",
-"mcap_cr": 6081.7342464,
+"mcap_cr": 6461.6910848,
 "rev_ttm_cr": 1199.7149184,
 "sector": "Industrials",
 "industry": "Metal Fabrication"
@@ -1200,11 +1200,11 @@
 "industry": "Footwear & Accessories"
 },
 "BANARISUG.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bannari Amman Sugars Limited",
-"mcap_cr": 3929.4406656,
+"mcap_cr": 3917.5278592,
 "rev_ttm_cr": 1439.0670336,
 "sector": "Consumer Defensive",
 "industry": "Confectioners"
@@ -1270,41 +1270,41 @@
 "industry": "Software - Application"
 },
 "BCLIND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "BCL Industries Limited",
-"mcap_cr": 812.8798208,
+"mcap_cr": 815.8313984,
 "rev_ttm_cr": 2550.0749824,
 "sector": "Consumer Defensive",
 "industry": "Beverages - Wineries & Distilleries"
 },
 "BCPL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "BCPL Railway Infrastructure Limited",
-"mcap_cr": 104.3555008,
+"mcap_cr": 109.4562048,
 "rev_ttm_cr": 245.092096,
 "sector": "Industrials",
 "industry": "Infrastructure Operations"
 },
 "BDL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bharat Dynamics Limited",
-"mcap_cr": 37389.3758976,
+"mcap_cr": 41038.5055744,
 "rev_ttm_cr": 3283.2108544,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
 },
 "BEL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bharat Electronics Limited",
-"mcap_cr": 289321.0451968,
+"mcap_cr": 300176.0612352,
 "rev_ttm_cr": 30252.9806336,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
@@ -1320,11 +1320,11 @@
 "industry": "Textile Manufacturing"
 },
 "BEML.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "BEML Limited",
-"mcap_cr": 16725.2639744,
+"mcap_cr": 19746.1557248,
 "rev_ttm_cr": 4888.6755328,
 "sector": "Industrials",
 "industry": "Conglomerates"
@@ -1350,11 +1350,11 @@
 "industry": "Specialty Chemicals"
 },
 "BGRENERGY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "BGR Energy Systems Limited",
-"mcap_cr": 2093.4068224,
+"mcap_cr": 2080.7786496,
 "rev_ttm_cr": 159.8899968,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -1380,11 +1380,11 @@
 "industry": "Coking Coal"
 },
 "BHARATFORG.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bharat Forge Limited",
-"mcap_cr": 84149.0890752,
+"mcap_cr": 89539.1236096,
 "rev_ttm_cr": 18380.8835584,
 "sector": "Industrials",
 "industry": "Metal Fabrication"
@@ -1400,11 +1400,11 @@
 "industry": "Auto Parts"
 },
 "BHARTIARTL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bharti Airtel Limited",
-"mcap_cr": 1328066.4879104,
+"mcap_cr": 1339172.7951872,
 "rev_ttm_cr": 228781.4049792,
 "sector": "Communication Services",
 "industry": "Telecom Services"
@@ -1420,31 +1420,31 @@
 "industry": "Telecom Services"
 },
 "BHEL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bharat Heavy Electricals Limited",
-"mcap_cr": 144749.3763072,
+"mcap_cr": 151295.6493824,
 "rev_ttm_cr": 37781.5400448,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "BIGBLOC.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bigbloc Construction Limited",
-"mcap_cr": 476.5439488,
+"mcap_cr": 459.9796224,
 "rev_ttm_cr": 321.7519104,
 "sector": "Industrials",
 "industry": "Building Products & Equipment"
 },
 "BIOCON.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Biocon Limited",
-"mcap_cr": 58418.6855424,
+"mcap_cr": 59810.77504,
 "rev_ttm_cr": 17414.4995328,
 "sector": "Healthcare",
 "industry": "Biotechnology"
@@ -1460,11 +1460,11 @@
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "BIRLACORPN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Birla Corporation Limited",
-"mcap_cr": 6324.0638464,
+"mcap_cr": 6311.3576448,
 "rev_ttm_cr": 10056.7302144,
 "sector": "Basic Materials",
 "industry": "Building Materials"
@@ -1490,11 +1490,11 @@
 "industry": "Capital Markets"
 },
 "BLKASHYAP.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "B.L. Kashyap and Sons Limited",
-"mcap_cr": 1239.476736,
+"mcap_cr": 1198.2134272,
 "rev_ttm_cr": 1530.8591104,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -1520,31 +1520,31 @@
 "industry": "Integrated Freight & Logistics"
 },
 "BLUEJET.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Blue Jet Healthcare Limited",
-"mcap_cr": 8913.5202304,
+"mcap_cr": 8856.276992,
 "rev_ttm_cr": 1095.9389696,
 "sector": "Healthcare",
 "industry": "Biotechnology"
 },
 "BLUSPRING.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bluspring Enterprises Limited",
-"mcap_cr": 2290.2175744,
+"mcap_cr": 2059.027456,
 "rev_ttm_cr": 3948.335104,
 "sector": "Industrials",
 "industry": "Specialty Business Services"
 },
 "BMWVENTLTD.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "BMW Ventures Limited",
-"mcap_cr": 548.9926656,
+"mcap_cr": 527.0537728,
 "rev_ttm_cr": 2632.536064,
 "sector": "Basic Materials",
 "industry": "Steel"
@@ -1590,11 +1590,11 @@
 "industry": "Auto Parts"
 },
 "BPCL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bharat Petroleum Corporation Limited",
-"mcap_cr": 132476.2791936,
+"mcap_cr": 135144.4594688,
 "rev_ttm_cr": 538087.7320192,
 "sector": "Energy",
 "industry": "Oil & Gas Refining & Marketing"
@@ -1720,41 +1720,41 @@
 "industry": "Insurance - Life"
 },
 "CAPACITE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Capacit'e Infraprojects Limited",
-"mcap_cr": 1384.0374784,
+"mcap_cr": 1382.599168,
 "rev_ttm_cr": 2787.069952,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "CAPILLARY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Capillary Technologies India Limited",
-"mcap_cr": 4031.9737856,
+"mcap_cr": 4058.6326016,
 "rev_ttm_cr": 903.379968,
 "sector": "Technology",
 "industry": "Software - Application"
 },
 "CAPLIPOINT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Caplin Point Laboratories Limited",
-"mcap_cr": 15455.4580992,
+"mcap_cr": 15578.5969664,
 "rev_ttm_cr": 2385.5099904,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "CAPTRUST.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Capital Trust Limited",
-"mcap_cr": 68.0897344,
+"mcap_cr": 69.8173824,
 "rev_ttm_cr": 45.1583008,
 "sector": "Financial Services",
 "industry": "Credit Services"
@@ -1790,11 +1790,11 @@
 "industry": "Furnishings, Fixtures & Appliances"
 },
 "CCCL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Consolidated Construction Consortium Limited",
-"mcap_cr": 449.4400512,
+"mcap_cr": 474.9052928,
 "rev_ttm_cr": 423.9474944,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -1810,21 +1810,21 @@
 "industry": "Auto Parts"
 },
 "CEIGALL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ceigall India Limited",
-"mcap_cr": 6555.3289216,
+"mcap_cr": 6512.6490112,
 "rev_ttm_cr": 4369.7729536,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "CEINSYS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ceinsys Tech Limited",
-"mcap_cr": 1313.4193664,
+"mcap_cr": 1374.5573888,
 "rev_ttm_cr": 657.92,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -1840,11 +1840,11 @@
 "industry": "Engineering & Construction"
 },
 "CENTUM.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Centum Electronics Limited",
-"mcap_cr": 6121.807872,
+"mcap_cr": 5933.740032,
 "rev_ttm_cr": 1093.675008,
 "sector": "Technology",
 "industry": "Electronic Components"
@@ -1860,31 +1860,31 @@
 "industry": "Waste Management"
 },
 "CESC.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "CESC Limited",
-"mcap_cr": 16692.9088512,
+"mcap_cr": 16790.9998592,
 "rev_ttm_cr": 19193.339904,
 "sector": "Utilities",
 "industry": "Utilities - Regulated Electric"
 },
 "CEWATER.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Concord Enviro Systems Limited",
-"mcap_cr": 437.663232,
+"mcap_cr": 440.0225792,
 "rev_ttm_cr": 550.420992,
 "sector": "Utilities",
 "industry": "Utilities - Regulated Water"
 },
 "CGCL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Capri Global Capital Limited",
-"mcap_cr": 22380.6636032,
+"mcap_cr": 21543.5902976,
 "rev_ttm_cr": 3602.896896,
 "sector": "Financial Services",
 "industry": "Credit Services"
@@ -1910,31 +1910,31 @@
 "industry": "Chemicals"
 },
 "CHEVIOT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Cheviot Company Limited",
-"mcap_cr": 620.9913344,
-"rev_ttm_cr": 659.376384,
+"mcap_cr": 622.8606976,
+"rev_ttm_cr": 639.8385152,
 "sector": "Consumer Cyclical",
 "industry": "Textile Manufacturing"
 },
 "CHOICEIN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Choice International Limited",
-"mcap_cr": 16661.454848,
+"mcap_cr": 17257.6063488,
 "rev_ttm_cr": 1217.1086848,
 "sector": "Financial Services",
 "industry": "Capital Markets"
 },
 "CHOLAFIN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Cholamandalam Investment and Finance Company Limited",
-"mcap_cr": 157056.2768896,
+"mcap_cr": 154748.8985088,
 "rev_ttm_cr": 15168.4005888,
 "sector": "Financial Services",
 "industry": "Credit Services"
@@ -1960,91 +1960,91 @@
 "industry": "Education & Training Services"
 },
 "CMSINFO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "CMS Info Systems Limited",
-"mcap_cr": 3295.7054976,
+"mcap_cr": 3331.0795776,
 "rev_ttm_cr": 2535.469056,
 "sector": "Industrials",
 "industry": "Specialty Business Services"
 },
 "CNL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Creative Newtech Limited",
-"mcap_cr": 2057.2844032,
+"mcap_cr": 1950.2155776,
 "rev_ttm_cr": 2883.388416,
 "sector": "Technology",
 "industry": "Electronics & Computer Distribution"
 },
 "COALINDIA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Coal India Limited",
-"mcap_cr": 235416.2171904,
+"mcap_cr": 240931.8842368,
 "rev_ttm_cr": 179361.5593472,
 "sector": "Energy",
 "industry": "Thermal Coal"
 },
 "COCHINSHIP.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Cochin Shipyard Limited",
-"mcap_cr": 28675.8043648,
+"mcap_cr": 29991.2101888,
 "rev_ttm_cr": 5178.2705152,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
 },
 "COFORGE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Coforge Limited",
-"mcap_cr": 94917.3551104,
+"mcap_cr": 93048.8057856,
 "rev_ttm_cr": 20380.4000256,
 "sector": "Technology",
 "industry": "Information Technology Services"
 },
 "COMPUSOFT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Compucom Software Limited",
-"mcap_cr": 100.7263552,
+"mcap_cr": 99.2229824,
 "rev_ttm_cr": 33.7283008,
 "sector": "Consumer Defensive",
 "industry": "Education & Training Services"
 },
 "COMSYN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Commercial Syn Bags Limited",
-"mcap_cr": 1185.1916288,
+"mcap_cr": 1119.1169024,
 "rev_ttm_cr": 429.794304,
 "sector": "Consumer Cyclical",
 "industry": "Packaging & Containers"
 },
 "CONCOR.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Container Corporation of India Limited",
-"mcap_cr": 32540.1247744,
+"mcap_cr": 32239.2850432,
 "rev_ttm_cr": 9109.1402752,
 "sector": "Industrials",
 "industry": "Railroads"
 },
 "CONCORDBIO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Concord Biotech Limited",
-"mcap_cr": 11445.0128896,
+"mcap_cr": 11455.4748928,
 "rev_ttm_cr": 1170.4047616,
 "sector": "Healthcare",
 "industry": "Biotechnology"
@@ -2080,17 +2080,17 @@
 "industry": "Packaging & Containers"
 },
 "CPEDU.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Career Point Edutech Ltd.",
-"mcap_cr": 325.671808,
+"mcap_cr": 340.8265216,
 "rev_ttm_cr": 58.5239,
 "sector": "Consumer Defensive",
 "industry": "Education & Training Services"
 },
 "CPL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Captain Polyplast Limited",
@@ -2100,11 +2100,11 @@
 "industry": "Farm & Heavy Construction Machinery"
 },
 "CPPLUS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aditya Infotech Limited",
-"mcap_cr": 49979.0381056,
+"mcap_cr": 52897.4774272,
 "rev_ttm_cr": 5709.5458816,
 "sector": "Industrials",
 "industry": "Building Products & Equipment"
@@ -2140,21 +2140,21 @@
 "industry": "Financial Data & Stock Exchanges"
 },
 "CROMPTON.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Crompton Greaves Consumer Electricals Limited",
-"mcap_cr": 14101.7366528,
+"mcap_cr": 13461.684224,
 "rev_ttm_cr": 8679.8802944,
 "sector": "Consumer Cyclical",
 "industry": "Furnishings, Fixtures & Appliances"
 },
 "CSM.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "CSM Technologies Limited",
-"mcap_cr": 403.38432,
+"mcap_cr": 430.0633088,
 "rev_ttm_cr": 210.0390016,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -2170,11 +2170,11 @@
 "industry": "Banks - Regional"
 },
 "CUMMINSIND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Cummins India Limited",
-"mcap_cr": 112343.6199936,
+"mcap_cr": 118746.9328384,
 "rev_ttm_cr": 12793.3202432,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -2210,11 +2210,11 @@
 "industry": "Household & Personal Products"
 },
 "DALBHARAT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Dalmia Bharat Limited",
-"mcap_cr": 29368.2937856,
+"mcap_cr": 28106.7552768,
 "rev_ttm_cr": 15203.999744,
 "sector": "Basic Materials",
 "industry": "Building Materials"
@@ -2230,41 +2230,41 @@
 "industry": "Confectioners"
 },
 "DATAMATICS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Datamatics Global Services Limited",
-"mcap_cr": 3882.698752,
+"mcap_cr": 4287.5777024,
 "rev_ttm_cr": 2089.9100672,
 "sector": "Technology",
 "industry": "Information Technology Services"
 },
 "DATAPATTNS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Data Patterns (India) Limited",
-"mcap_cr": 23653.2269056,
+"mcap_cr": 24046.2348288,
 "rev_ttm_cr": 767.2600064,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
 },
 "DBL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Dilip Buildcon Limited",
-"mcap_cr": 6467.7408768,
+"mcap_cr": 6362.9643776,
 "rev_ttm_cr": 9065.8439168,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "DBREALTY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Valor Estate Limited",
-"mcap_cr": 4415.73376,
+"mcap_cr": 4505.2305408,
 "rev_ttm_cr": 883.2971776,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
@@ -2280,11 +2280,11 @@
 "industry": "Biotechnology"
 },
 "DCI.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "DC Infotech and Communication Limited",
-"mcap_cr": 608.3580416,
+"mcap_cr": 558.0919808,
 "rev_ttm_cr": 815.1766016,
 "sector": "Technology",
 "industry": "Electronics & Computer Distribution"
@@ -2320,21 +2320,21 @@
 "industry": "Chemicals"
 },
 "DCXINDIA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "DCX Systems Limited",
-"mcap_cr": 1578.7912192,
+"mcap_cr": 1592.380416,
 "rev_ttm_cr": 571.6250112,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
 },
 "DEEDEV.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "DEE Development Engineers Limited",
-"mcap_cr": 3872.3354624,
+"mcap_cr": 3455.6428288,
 "rev_ttm_cr": 1235.689984,
 "sector": "Industrials",
 "industry": "Metal Fabrication"
@@ -2360,21 +2360,21 @@
 "industry": "Chemicals"
 },
 "DEEPINDS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Deep Industries Limited",
-"mcap_cr": 4066.56,
+"mcap_cr": 4018.8801024,
 "rev_ttm_cr": 1044.5498368,
 "sector": "Energy",
 "industry": "Oil & Gas E&P"
 },
 "DELHIVERY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Delhivery Limited",
-"mcap_cr": 34253.176832,
+"mcap_cr": 34837.8038272,
 "rev_ttm_cr": 11652.096,
 "sector": "Industrials",
 "industry": "Integrated Freight & Logistics"
@@ -2410,21 +2410,21 @@
 "industry": "Entertainment"
 },
 "DENTA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Denta Water and Infra Solutions Limited",
-"mcap_cr": 595.0896128,
+"mcap_cr": 594.3420416,
 "rev_ttm_cr": 237.8530048,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "DEVIT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Dev Information Technology Limited",
-"mcap_cr": 107.5926912,
+"mcap_cr": 107.7636608,
 "rev_ttm_cr": 204.765504,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -2440,11 +2440,11 @@
 "industry": "Restaurants"
 },
 "DHANUKA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Dhanuka Agritech Limited",
-"mcap_cr": 4039.9106048,
+"mcap_cr": 4092.2902528,
 "rev_ttm_cr": 2012.6951424,
 "sector": "Basic Materials",
 "industry": "Agricultural Inputs"
@@ -2470,21 +2470,21 @@
 "industry": "Agricultural Inputs"
 },
 "DIACABS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Diamond Power Infrastructure Limited",
-"mcap_cr": 21772.7762432,
+"mcap_cr": 21270.396928,
 "rev_ttm_cr": 2891.7266432,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "DIAMINESQ.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Diamines and Chemicals Limited",
-"mcap_cr": 218.7578112,
+"mcap_cr": 215.278592,
 "rev_ttm_cr": 41.1663008,
 "sector": "Basic Materials",
 "industry": "Chemicals"
@@ -2510,21 +2510,21 @@
 "industry": "Specialty Chemicals"
 },
 "DIFFNKG.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Diffusion Engineers Limited",
-"mcap_cr": 1574.3389696,
+"mcap_cr": 1595.8723584,
 "rev_ttm_cr": 478.4410112,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "DIVGIITTS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Divgi TorqTransfer Systems Limited",
-"mcap_cr": 2338.2177792,
+"mcap_cr": 2347.5453952,
 "rev_ttm_cr": 478.473984,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
@@ -2620,21 +2620,21 @@
 "industry": "Real Estate - Development"
 },
 "DSSL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Dynacons Systems & Solutions Limited",
-"mcap_cr": 1310.8366336,
+"mcap_cr": 1293.8326016,
 "rev_ttm_cr": 1608.0845824,
 "sector": "Technology",
 "industry": "Information Technology Services"
 },
 "DUCON.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ducon Infratechnologies Limited",
-"mcap_cr": 76.4574912,
+"mcap_cr": 77.0323584,
 "rev_ttm_cr": 407.747712,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -2650,11 +2650,11 @@
 "industry": "Auto Parts"
 },
 "E2E.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "E2E Networks Limited",
-"mcap_cr": 9302.0413952,
+"mcap_cr": 10765.8616832,
 "rev_ttm_cr": 546.1891072,
 "sector": "Technology",
 "industry": "Software - Infrastructure"
@@ -2670,11 +2670,11 @@
 "industry": "Travel Services"
 },
 "EDELWEISS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Edelweiss Financial Services Limited",
-"mcap_cr": 12129.9238912,
+"mcap_cr": 11446.521856,
 "rev_ttm_cr": 7917.5335936,
 "sector": "Financial Services",
 "industry": "Financial Conglomerates"
@@ -2700,11 +2700,11 @@
 "industry": "Auto Manufacturers"
 },
 "EIEL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Enviro Infra Engineers Limited",
-"mcap_cr": 2900.9844224,
+"mcap_cr": 2873.4261248,
 "rev_ttm_cr": 1400.2845696,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -2760,11 +2760,11 @@
 "industry": "Steel"
 },
 "ELLEN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ellenbarrie Industrial Gases Limited",
-"mcap_cr": 4000.4571136,
+"mcap_cr": 3940.5592576,
 "rev_ttm_cr": 381.812992,
 "sector": "Basic Materials",
 "industry": "Chemicals"
@@ -2830,11 +2830,11 @@
 "industry": "Capital Markets"
 },
 "EMMBI.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Emmbi Industries Limited",
-"mcap_cr": 142.3008896,
+"mcap_cr": 140.915584,
 "rev_ttm_cr": 481.7439744,
 "sector": "Consumer Cyclical",
 "industry": "Packaging & Containers"
@@ -2850,11 +2850,11 @@
 "industry": "Solar"
 },
 "EMSLIMITED.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "EMS Limited",
-"mcap_cr": 1638.4364544,
+"mcap_cr": 1629.2739072,
 "rev_ttm_cr": 671.5101184,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -2870,11 +2870,11 @@
 "industry": "Auto Parts"
 },
 "EPACKPEB.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "EPack Prefab Technologies Limited",
-"mcap_cr": 2092.7225856,
+"mcap_cr": 2008.1924096,
 "rev_ttm_cr": 1663.0060032,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -2890,11 +2890,11 @@
 "industry": "Chemicals"
 },
 "EQUITASBNK.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Equitas Small Finance Bank Limited",
-"mcap_cr": 6613.0989056,
+"mcap_cr": 5980.3926528,
 "rev_ttm_cr": 4985.8945024,
 "sector": "Financial Services",
 "industry": "Banks - Regional"
@@ -2940,21 +2940,21 @@
 "industry": "Marine Shipping"
 },
 "ESTER.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ester Industries Limited",
-"mcap_cr": 891.4097152,
+"mcap_cr": 889.845248,
 "rev_ttm_cr": 1558.7187712,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
 },
 "ETERNAL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Eternal Limited",
-"mcap_cr": 333594.5715712,
+"mcap_cr": 351743.7181952,
 "rev_ttm_cr": 77956.0026112,
 "sector": "Consumer Cyclical",
 "industry": "Internet Retail"
@@ -2980,11 +2980,11 @@
 "industry": "Building Materials"
 },
 "EXICOM.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Exicom Tele-Systems Limited",
-"mcap_cr": 1764.2145792,
+"mcap_cr": 1755.7256192,
 "rev_ttm_cr": 1384.3677184,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
@@ -3000,21 +3000,21 @@
 "industry": "Information Technology Services"
 },
 "FABTECH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Fabtech Technologies Limited",
-"mcap_cr": 627.5562496,
+"mcap_cr": 609.5537152,
 "rev_ttm_cr": 417.7490944,
 "sector": "Healthcare",
 "industry": "Health Information Services"
 },
 "FIBERWEB.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Fiberweb (India) Limited",
-"mcap_cr": 71.6337728,
+"mcap_cr": 72.1808192,
 "rev_ttm_cr": 75.9804992,
 "sector": "Consumer Cyclical",
 "industry": "Textile Manufacturing"
@@ -3070,11 +3070,11 @@
 "industry": "Internet Retail"
 },
 "FISCHER.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Fischer Medical Ventures Limited",
-"mcap_cr": 1452.5671424,
+"mcap_cr": 1817.2809216,
 "rev_ttm_cr": 388.0867072,
 "sector": "Healthcare",
 "industry": "Medical Devices"
@@ -3100,11 +3100,11 @@
 "industry": "Business Equipment & Supplies"
 },
 "FOCUS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Focus Lighting and Fixtures Limited",
-"mcap_cr": 346.770176,
+"mcap_cr": 347.4132736,
 "rev_ttm_cr": 204.7833984,
 "sector": "Consumer Cyclical",
 "industry": "Furnishings, Fixtures & Appliances"
@@ -3120,11 +3120,11 @@
 "industry": "Medical Care Facilities"
 },
 "FSL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Firstsource Solutions Limited",
-"mcap_cr": 19621.8486784,
+"mcap_cr": 19165.2036608,
 "rev_ttm_cr": 10577.0057728,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -3180,11 +3180,11 @@
 "industry": "Oil & Gas Refining & Marketing"
 },
 "GANESHBE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ganesh Benzoplast Limited",
-"mcap_cr": 591.7530624,
+"mcap_cr": 650.3524352,
 "rev_ttm_cr": 465.345024,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -3220,21 +3220,21 @@
 "industry": "Capital Markets"
 },
 "GEMAROMA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Gem Aromatics Limited",
-"mcap_cr": 723.3276416,
+"mcap_cr": 704.1566208,
 "rev_ttm_cr": 392.1639936,
 "sector": "Basic Materials",
 "industry": "Chemicals"
 },
 "GENESYS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Genesys International Corporation Limited",
-"mcap_cr": 1107.6790272,
+"mcap_cr": 1100.3239424,
 "rev_ttm_cr": 349.3021952,
 "sector": "Technology",
 "industry": "Software - Application"
@@ -3260,11 +3260,11 @@
 "industry": "Asset Management"
 },
 "GHCL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "GHCL Limited",
-"mcap_cr": 4012.7504384,
+"mcap_cr": 3760.7735296,
 "rev_ttm_cr": 3129.339904,
 "sector": "Basic Materials",
 "industry": "Chemicals"
@@ -3290,41 +3290,41 @@
 "industry": "Farm Products"
 },
 "GIPCL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Gujarat Industries Power Company Limited",
-"mcap_cr": 2385.0481664,
+"mcap_cr": 2332.5851648,
 "rev_ttm_cr": 1734.2447616,
 "sector": "Utilities",
 "industry": "Utilities - Regulated Electric"
 },
 "GKENERGY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "GK Energy Limited",
-"mcap_cr": 1903.8457856,
+"mcap_cr": 1964.6908416,
 "rev_ttm_cr": 1900.2949632,
 "sector": "Utilities",
 "industry": "Utilities - Renewable"
 },
 "GLAND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Gland Pharma Limited",
-"mcap_cr": 54411.9095296,
+"mcap_cr": 57240.2630656,
 "rev_ttm_cr": 7072.0118784,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "GLASSWALL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "GLASS WALL SYSTEM (I) LTD",
-"mcap_cr": 2317.797376,
+"mcap_cr": 2216.2323456,
 "rev_ttm_cr": 489.4889984,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -3340,31 +3340,31 @@
 "industry": "Drug Manufacturers - General"
 },
 "GLENMARK.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Glenmark Pharmaceuticals Limited",
-"mcap_cr": 74987.0972928,
+"mcap_cr": 78430.2342144,
 "rev_ttm_cr": 15997.1295232,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "GLOBAL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Global Education Limited",
-"mcap_cr": 710.8393984,
+"mcap_cr": 735.883008,
 "rev_ttm_cr": 95.4966016,
 "sector": "Consumer Defensive",
 "industry": "Education & Training Services"
 },
 "GLOBECIVIL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Globe Civil Projects Limited",
-"mcap_cr": 221.5574784,
+"mcap_cr": 215.4064384,
 "rev_ttm_cr": 430.6690048,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -3380,11 +3380,11 @@
 "industry": "Integrated Freight & Logistics"
 },
 "GMDCLTD.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Gujarat Mineral Development Corporation Limited",
-"mcap_cr": 14836.2903552,
+"mcap_cr": 14712.2700288,
 "rev_ttm_cr": 3202.8100608,
 "sector": "Energy",
 "industry": "Thermal Coal"
@@ -3400,11 +3400,11 @@
 "industry": "Specialty Industrial Machinery"
 },
 "GMRAIRPORT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "GMR Airports Limited",
-"mcap_cr": 109083.099136,
+"mcap_cr": 109754.7382784,
 "rev_ttm_cr": 15991.619584,
 "sector": "Industrials",
 "industry": "Airports & Air Services"
@@ -3480,41 +3480,41 @@
 "industry": "Real Estate - Development"
 },
 "GOLDIAM.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Goldiam International Limited",
-"mcap_cr": 4314.9672448,
+"mcap_cr": 4365.4037504,
 "rev_ttm_cr": 1162.1310464,
 "sector": "Consumer Cyclical",
 "industry": "Luxury Goods"
 },
 "GOODLUCK.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Goodluck India Limited",
-"mcap_cr": 5124.3810816,
+"mcap_cr": 5185.705984,
 "rev_ttm_cr": 4775.8483456,
 "sector": "Basic Materials",
 "industry": "Steel"
 },
 "GPTINFRA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "GPT Infraprojects Limited",
-"mcap_cr": 1423.1181312,
+"mcap_cr": 1439.2928256,
 "rev_ttm_cr": 1292.0723456,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "GRANULES.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Granules India Limited",
-"mcap_cr": 22852.1312256,
+"mcap_cr": 22160.6346752,
 "rev_ttm_cr": 5895.2957952,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
@@ -3550,11 +3550,11 @@
 "industry": "Metal Fabrication"
 },
 "GREAVESCOT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Greaves Cotton Limited",
-"mcap_cr": 6269.4223872,
+"mcap_cr": 7789.4303744,
 "rev_ttm_cr": 4025.7601536,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -3580,21 +3580,21 @@
 "industry": "Utilities - Independent Power Producers"
 },
 "GRINFRA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "G R Infraprojects Limited",
-"mcap_cr": 7358.1543424,
+"mcap_cr": 7024.3303424,
 "rev_ttm_cr": 9921.26976,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "GRSE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Garden Reach Shipbuilders & Engineers Limited",
-"mcap_cr": 23068.4819456,
+"mcap_cr": 25110.945792,
 "rev_ttm_cr": 7656.214528,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
@@ -3650,51 +3650,51 @@
 "industry": "Utilities - Regulated Gas"
 },
 "GULFPETRO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "GP Petroleums Limited",
-"mcap_cr": 305.5494144,
+"mcap_cr": 298.7175168,
 "rev_ttm_cr": 903.0427648,
 "sector": "Energy",
 "industry": "Oil & Gas Refining & Marketing"
 },
 "GULPOLY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Gulshan Polyols Limited",
-"mcap_cr": 945.1880448,
+"mcap_cr": 970.9320192,
 "rev_ttm_cr": 2432.2996224,
 "sector": "Basic Materials",
 "industry": "Chemicals"
 },
 "GVPIL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "GE Power India Limited",
-"mcap_cr": 3558.0141568,
+"mcap_cr": 3828.9403904,
 "rev_ttm_cr": 1321.939968,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "GVT&D.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "GE Vernova T&D India Limited",
-"mcap_cr": 107411.5182592,
+"mcap_cr": 113454.219264,
 "rev_ttm_cr": 7200.8400896,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "HAL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hindustan Aeronautics Limited",
-"mcap_cr": 319674.4368128,
+"mcap_cr": 352725.3164032,
 "rev_ttm_cr": 34769.6201728,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
@@ -3710,21 +3710,21 @@
 "industry": "Farm Products"
 },
 "HAPPSTMNDS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Happiest Minds Technologies Limited",
-"mcap_cr": 4377.1301888,
+"mcap_cr": 4232.1272832,
 "rev_ttm_cr": 2465.580032,
 "sector": "Technology",
 "industry": "Information Technology Services"
 },
 "HARDWYN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hardwyn India Limited",
-"mcap_cr": 603.1076352,
+"mcap_cr": 666.0168192,
 "rev_ttm_cr": 190.6865024,
 "sector": "Industrials",
 "industry": "Building Products & Equipment"
@@ -3750,21 +3750,21 @@
 "industry": "Electrical Equipment & Parts"
 },
 "HBLENGINE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "HBL Engineering Limited",
-"mcap_cr": 21344.01024,
+"mcap_cr": 20463.9174656,
 "rev_ttm_cr": 2987.7499904,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
 "HCC.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hindustan Construction Company Limited",
-"mcap_cr": 4219.9629824,
+"mcap_cr": 4112.5646336,
 "rev_ttm_cr": 3807.7698048,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -3790,11 +3790,11 @@
 "industry": "Electronics & Computer Distribution"
 },
 "HCLTECH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "USD",
 "name": "HCL Technologies Limited",
-"mcap_cr": 369264.9250816,
+"mcap_cr": 388346.6489856,
 "rev_ttm_cr": 130671.2039424,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -3810,21 +3810,21 @@
 "industry": "Insurance - Life"
 },
 "HECPROJECT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "HEC Infra Projects Limited",
-"mcap_cr": 115.0687488,
-"rev_ttm_cr": 179.6994048,
+"mcap_cr": 110.8635392,
+"rev_ttm_cr": 182.8361984,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "HEGAM.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "HEG Advanced Materials Limited",
-"mcap_cr": 8530.9087744,
+"mcap_cr": 9147.6320256,
 "rev_ttm_cr": 2964.9147904,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
@@ -3840,61 +3840,61 @@
 "industry": "Auto Manufacturers"
 },
 "HEXT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hexaware Technologies Limited",
-"mcap_cr": 29417.2360704,
+"mcap_cr": 29298.4946688,
 "rev_ttm_cr": 14869.5007232,
 "sector": "Technology",
 "industry": "Information Technology Services"
 },
 "HFCL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "HFCL Limited",
-"mcap_cr": 27330.510848,
+"mcap_cr": 27657.9876864,
 "rev_ttm_cr": 7491.6798464,
 "sector": "Technology",
 "industry": "Communication Equipment"
 },
 "HGINFRA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "H.G. Infra Engineering Limited",
-"mcap_cr": 2559.2696832,
+"mcap_cr": 2570.022912,
 "rev_ttm_cr": 4922.1410816,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "HIKAL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hikal Limited",
-"mcap_cr": 2709.410816,
+"mcap_cr": 2733.0844672,
 "rev_ttm_cr": 1850.6999808,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "HILINFRA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Highway Infrastructure Limited",
-"mcap_cr": 610.486016,
-"rev_ttm_cr": 819.1229952,
+"mcap_cr": 628.2010112,
+"rev_ttm_cr": 923.4912256,
 "sector": "Industrials",
 "industry": "Infrastructure Operations"
 },
 "HILTON.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hilton Metal Forging Limited",
-"mcap_cr": 76.479296,
+"mcap_cr": 77.1483584,
 "rev_ttm_cr": 247.7321984,
 "sector": "Industrials",
 "industry": "Metal Fabrication"
@@ -3940,21 +3940,21 @@
 "industry": "Furnishings, Fixtures & Appliances"
 },
 "HINDZINC.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hindustan Zinc Limited",
-"mcap_cr": 223498.2596608,
+"mcap_cr": 229012.2752,
 "rev_ttm_cr": 51132.9992704,
 "sector": "Basic Materials",
 "industry": "Other Industrial Metals & Mining"
 },
 "HIRECT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hirect Limited",
-"mcap_cr": 2982.4231424,
+"mcap_cr": 3011.6763648,
 "rev_ttm_cr": 1131.3380352,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
@@ -3970,11 +3970,11 @@
 "industry": "Auto Parts"
 },
 "HLEGLAS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "HLE Glascoat Limited",
-"mcap_cr": 2762.9092864,
+"mcap_cr": 2723.3202176,
 "rev_ttm_cr": 1366.4715776,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -4020,21 +4020,21 @@
 "industry": "Specialty Chemicals"
 },
 "HPL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "HPL Electric & Power Limited",
-"mcap_cr": 1549.0630656,
+"mcap_cr": 1560.5728256,
 "rev_ttm_cr": 2117.173248,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
 "HSCL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Himadri Speciality Chemical Limited",
-"mcap_cr": 27900.428288,
+"mcap_cr": 27474.0641792,
 "rev_ttm_cr": 5594.6887168,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -4110,11 +4110,11 @@
 "industry": "Telecom Services"
 },
 "IDEAFORGE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "ideaForge Technology Limited",
-"mcap_cr": 3541.1972096,
+"mcap_cr": 4146.9710336,
 "rev_ttm_cr": 332.4630016,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
@@ -4170,11 +4170,11 @@
 "industry": "Credit Services"
 },
 "IKS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Inventurus Knowledge Solutions Limited",
-"mcap_cr": 26904.9413632,
+"mcap_cr": 27156.578304,
 "rev_ttm_cr": 4158.7089408,
 "sector": "Healthcare",
 "industry": "Health Information Services"
@@ -4210,21 +4210,21 @@
 "industry": "Other Industrial Metals & Mining"
 },
 "INA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Insolation Energy Limited",
-"mcap_cr": 1476.5867008,
+"mcap_cr": 1525.8504192,
 "rev_ttm_cr": 2524.8342016,
 "sector": "Technology",
 "industry": "Solar"
 },
 "INDGN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indegene Limited",
-"mcap_cr": 15696.9140224,
+"mcap_cr": 16095.4761216,
 "rev_ttm_cr": 4130.899968,
 "sector": "Healthcare",
 "industry": "Health Information Services"
@@ -4260,11 +4260,11 @@
 "industry": "Chemicals"
 },
 "INDIANHUME.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "The Indian Hume Pipe Company Limited",
-"mcap_cr": 1547.5269632,
+"mcap_cr": 1569.1265024,
 "rev_ttm_cr": 1222.9238784,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -4280,11 +4280,11 @@
 "industry": "Airlines"
 },
 "INDIQUBE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "IndiQube Spaces Limited",
-"mcap_cr": 3650.5993216,
+"mcap_cr": 3986.827264,
 "rev_ttm_cr": 1685.9679744,
 "sector": "Real Estate",
 "industry": "Real Estate Services"
@@ -4300,11 +4300,11 @@
 "industry": "Chemicals"
 },
 "INDOCO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indoco Remedies Limited",
-"mcap_cr": 2121.4429184,
+"mcap_cr": 2091.1976448,
 "rev_ttm_cr": 1908.6389248,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
@@ -4330,11 +4330,11 @@
 "industry": "Credit Services"
 },
 "INDOTECH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indo Tech Transformers Limited",
-"mcap_cr": 2462.7779584,
+"mcap_cr": 2626.9632512,
 "rev_ttm_cr": 902.0361728,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
@@ -4350,12 +4350,12 @@
 "industry": "Agricultural Inputs"
 },
 "INDOWIND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indowind Energy Limited",
-"mcap_cr": 139.749888,
-"rev_ttm_cr": 37.6385984,
+"mcap_cr": 135.5638272,
+"rev_ttm_cr": 35.016,
 "sector": "Utilities",
 "industry": "Utilities - Renewable"
 },
@@ -4370,11 +4370,11 @@
 "industry": "Banks - Regional"
 },
 "INNOVISION.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Innovision Limited",
-"mcap_cr": 564.0178688,
+"mcap_cr": 552.754176,
 "rev_ttm_cr": 1121.2699648,
 "sector": "Industrials",
 "industry": "Staffing & Employment Services"
@@ -4390,87 +4390,87 @@
 "industry": "Utilities - Renewable"
 },
 "INOXINDIA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "INOX India Limited",
-"mcap_cr": 18993.7664,
+"mcap_cr": 20172.6902272,
 "rev_ttm_cr": 1716.488704,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "INOXWIND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Inox Wind Limited",
-"mcap_cr": 9280.6373376,
+"mcap_cr": 9289.2782592,
 "rev_ttm_cr": 4620.4776448,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "INTELLECT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Intellect Design Arena Limited",
-"mcap_cr": 8135.0811648,
+"mcap_cr": 7965.9352064,
 "rev_ttm_cr": 3270.3029248,
 "sector": "Technology",
 "industry": "Software - Application"
 },
 "INTENTECH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Intense Technologies Limited",
-"mcap_cr": 176.4338816,
+"mcap_cr": 138.2696064,
 "rev_ttm_cr": 117.6140032,
 "sector": "Technology",
 "industry": "Software - Infrastructure"
 },
 "INTERARCH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Interarch Building Solutions Limited",
-"mcap_cr": 2666.1722112,
+"mcap_cr": 2569.6425984,
 "rev_ttm_cr": 1991.1694336,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "INVENTURE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Inventure Growth & Securities Limited",
-"mcap_cr": 93.4499968,
-"rev_ttm_cr": 40.2284,
+"mcap_cr": 92.4,
+"rev_ttm_cr": 45.8587008,
 "sector": "Financial Services",
 "industry": "Capital Markets"
 },
 "IOB.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indian Overseas Bank",
-"mcap_cr": 60119.0760448,
+"mcap_cr": 59541.3762048,
 "rev_ttm_cr": 16681.0451968,
 "sector": "Financial Services",
 "industry": "Banks - Regional"
 },
 "IOC.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indian Oil Corporation Limited",
-"mcap_cr": 204757.9521024,
+"mcap_cr": null,
 "rev_ttm_cr": 933820.7862784,
 "sector": "Energy",
 "industry": "Oil & Gas Refining & Marketing"
 },
 "IONEXCHANG.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ion Exchange (India) Limited",
@@ -4480,41 +4480,41 @@
 "industry": "Pollution & Treatment Controls"
 },
 "IRB.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "IRB Infrastructure Developers Limited",
-"mcap_cr": 21015.7191168,
+"mcap_cr": 20689.6136192,
 "rev_ttm_cr": 6258.0289536,
 "sector": "Industrials",
 "industry": "Infrastructure Operations"
 },
 "IRCON.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ircon International Limited",
-"mcap_cr": 10141.581312,
+"mcap_cr": 10253.5020544,
 "rev_ttm_cr": 9535.5101184,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "IREDA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indian Renewable Energy Development Agency Limited",
-"mcap_cr": 37138.038784,
+"mcap_cr": 36017.1569152,
 "rev_ttm_cr": 2844.7299584,
 "sector": "Financial Services",
 "industry": "Credit Services"
 },
 "IRIS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "IRIS RegTech Solutions Limited",
-"mcap_cr": 412.8792064,
+"mcap_cr": 427.519616,
 "rev_ttm_cr": 146.2390016,
 "sector": "Technology",
 "industry": "Software - Application"
@@ -4540,11 +4540,11 @@
 "industry": "Resorts & Casinos"
 },
 "ITI.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "ITI Limited",
-"mcap_cr": 26594.9331456,
+"mcap_cr": 24571.019264,
 "rev_ttm_cr": 2049.3211648,
 "sector": "Technology",
 "industry": "Communication Equipment"
@@ -4620,31 +4620,31 @@
 "industry": "Education & Training Services"
 },
 "JASH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jash Engineering Limited",
-"mcap_cr": 3345.4757888,
+"mcap_cr": 3358.7462144,
 "rev_ttm_cr": 793.4290944,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "JAYKAY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jaykay Enterprises Limited",
-"mcap_cr": 2723.4521088,
+"mcap_cr": 2787.1145984,
 "rev_ttm_cr": 279.085312,
 "sector": "Industrials",
 "industry": "Specialty Business Services"
 },
 "JAYNECOIND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jayaswal Neco Industries Limited",
-"mcap_cr": 8650.6233856,
+"mcap_cr": 8710.8255744,
 "rev_ttm_cr": 8003.56352,
 "sector": "Basic Materials",
 "industry": "Steel"
@@ -4670,11 +4670,11 @@
 "industry": "Integrated Freight & Logistics"
 },
 "JINDRILL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jindal Drilling & Industries Limited",
-"mcap_cr": 1436.0136704,
+"mcap_cr": 1577.0067968,
 "rev_ttm_cr": 1065.7773568,
 "sector": "Energy",
 "industry": "Oil & Gas Equipment & Services"
@@ -4688,21 +4688,21 @@
 "industry": "Conglomerates"
 },
 "JKCEMENT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "J.K. Cement Limited",
-"mcap_cr": 42026.1986304,
+"mcap_cr": 42570.940416,
 "rev_ttm_cr": 15130.2701056,
 "sector": "Basic Materials",
 "industry": "Building Materials"
 },
 "JKIL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "J. Kumar Infraprojects Limited",
-"mcap_cr": 3469.641728,
+"mcap_cr": 3282.369536,
 "rev_ttm_cr": 5947.058176,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -4758,31 +4758,31 @@
 "industry": "Capital Markets"
 },
 "JNKINDIA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "JNK India Limited",
-"mcap_cr": 1853.4733824,
+"mcap_cr": 1918.1000704,
 "rev_ttm_cr": 905.067008,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "JNPR.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Juniper Green Energy Limited",
-"mcap_cr": 13966.0673024,
+"mcap_cr": 13602.4768512,
 "rev_ttm_cr": 1048.2249728,
 "sector": "Utilities",
 "industry": "Utilities - Renewable"
 },
 "JSL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jindal Stainless Limited",
-"mcap_cr": 59723.9988224,
+"mcap_cr": 60626.2263808,
 "rev_ttm_cr": 46007.140352,
 "sector": "Basic Materials",
 "industry": "Steel"
@@ -4808,41 +4808,41 @@
 "industry": "Specialty Chemicals"
 },
 "JSWENERGY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "JSW Energy Limited",
-"mcap_cr": 92118.0045312,
+"mcap_cr": 87654.629376,
 "rev_ttm_cr": 20155.9392256,
 "sector": "Utilities",
 "industry": "Utilities - Independent Power Producers"
 },
 "JSWINFRA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "JSW Infrastructure Limited",
-"mcap_cr": 82239.7894656,
+"mcap_cr": 82925.9907072,
 "rev_ttm_cr": 5803.5798016,
 "sector": "Industrials",
 "industry": "Marine Shipping"
 },
 "JSWSTEEL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "JSW Steel Limited",
-"mcap_cr": 320350.4275456,
+"mcap_cr": 325356.2769408,
 "rev_ttm_cr": 199020.9961984,
 "sector": "Basic Materials",
 "industry": "Steel"
 },
 "JTLIND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "JTL Industries Limited",
-"mcap_cr": 2960.2975744,
+"mcap_cr": 2917.0587648,
 "rev_ttm_cr": 2498.5974784,
 "sector": "Basic Materials",
 "industry": "Steel"
@@ -4888,31 +4888,31 @@
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "JUNIPER.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Juniper Hotels Limited",
-"mcap_cr": 4405.1021824,
+"mcap_cr": 4357.2641792,
 "rev_ttm_cr": 1095.6803072,
 "sector": "Consumer Cyclical",
 "industry": "Lodging"
 },
 "JUSTDIAL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Just Dial Limited",
-"mcap_cr": 5570.711552,
+"mcap_cr": 5759.0956032,
 "rev_ttm_cr": 1283.219968,
 "sector": "Communication Services",
 "industry": "Internet Content & Information"
 },
 "JWL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jupiter Wagons Limited",
-"mcap_cr": 7923.019776,
+"mcap_cr": 9108.1179136,
 "rev_ttm_cr": 3113.4470144,
 "sector": "Industrials",
 "industry": "Railroads"
@@ -4928,41 +4928,41 @@
 "industry": "Specialty Industrial Machinery"
 },
 "JYOTISTRUC.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jyoti Structures Limited",
-"mcap_cr": 1385.839104,
+"mcap_cr": 1425.2299264,
 "rev_ttm_cr": 939.1399936,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "KABRAEXTRU.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kabra Extrusiontechnik Limited",
-"mcap_cr": 2805.2256768,
+"mcap_cr": 2774.4329728,
 "rev_ttm_cr": 592.6151168,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "KALPATARU.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kalpataru Limited",
-"mcap_cr": 4929.0665984,
+"mcap_cr": 4966.957056,
 "rev_ttm_cr": 3108.0200192,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
 },
 "KAMDHENU.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kamdhenu Limited",
-"mcap_cr": 1052.551168,
+"mcap_cr": 1064.9539584,
 "rev_ttm_cr": 804.8047104,
 "sector": "Basic Materials",
 "industry": "Steel"
@@ -5008,41 +5008,41 @@
 "industry": "Engineering & Construction"
 },
 "KAVDEFENCE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kavveri Defence & Wireless Technologies Limited",
-"mcap_cr": 410.9492992,
+"mcap_cr": 438.3660032,
 "rev_ttm_cr": 7.5221,
 "sector": "Technology",
 "industry": "Communication Equipment"
 },
 "KEC.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "KEC International Limited",
-"mcap_cr": 7859.5547136,
+"mcap_cr": 7868.8722944,
 "rev_ttm_cr": 22882.3498752,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "KELLTONTEC.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kellton Tech Solutions Limited",
-"mcap_cr": 600.4872704,
+"mcap_cr": 685.1559424,
 "rev_ttm_cr": 1257.5264768,
 "sector": "Technology",
 "industry": "Software - Application"
 },
 "KERNEX.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kernex Microsystems (India) Limited",
-"mcap_cr": 2667.7430272,
+"mcap_cr": 2672.7839744,
 "rev_ttm_cr": 1373.3885952,
 "sector": "Technology",
 "industry": "Software - Application"
@@ -5068,31 +5068,31 @@
 "industry": "Medical Care Facilities"
 },
 "KIRIINDUS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kiri Industries Limited",
-"mcap_cr": 3129.693184,
+"mcap_cr": 3155.4347008,
 "rev_ttm_cr": 1034.991104,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
 },
 "KIRLOSBROS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kirloskar Brothers Limited",
-"mcap_cr": 12471.9661056,
+"mcap_cr": 12308.3841536,
 "rev_ttm_cr": 4912.889856,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "KIRLOSENG.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kirloskar Oil Engines Limited",
-"mcap_cr": 25022.0412928,
+"mcap_cr": 25112.2941952,
 "rev_ttm_cr": 8284.6703616,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -5118,31 +5118,31 @@
 "industry": "Specialty Industrial Machinery"
 },
 "KMEW.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Knowledge Marine & Engineering Works Limited",
-"mcap_cr": 8996.7230976,
+"mcap_cr": 8945.9949568,
 "rev_ttm_cr": 343.8518016,
 "sector": "Industrials",
 "industry": "Marine Shipping"
 },
 "KNACK.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Knack Packaging Limited",
-"mcap_cr": 2523.9037952,
+"mcap_cr": 2481.6879616,
 "rev_ttm_cr": 1001.0940416,
 "sector": "Consumer Cyclical",
 "industry": "Packaging & Containers"
 },
 "KNRCON.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "KNR Constructions Limited",
-"mcap_cr": 2860.1556992,
+"mcap_cr": 2855.0934528,
 "rev_ttm_cr": 2639.581184,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -5198,41 +5198,41 @@
 "industry": "Banks - Regional"
 },
 "KOTYARK.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kotyark Industries Limited",
-"mcap_cr": 424.691968,
+"mcap_cr": 414.1764096,
 "rev_ttm_cr": 320.7936,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
 },
 "KPEL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "K.P. Energy Limited",
-"mcap_cr": 1142.5335296,
+"mcap_cr": 1137.04192,
 "rev_ttm_cr": 2034.9171712,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "KPIGREEN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "KPI Green Energy Limited",
-"mcap_cr": 6237.5387136,
+"mcap_cr": 6044.8083968,
 "rev_ttm_cr": 2879.722496,
 "sector": "Utilities",
 "industry": "Utilities - Renewable"
 },
 "KPIL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kalpataru Projects International Limited",
-"mcap_cr": 22415.6041216,
+"mcap_cr": 22733.2407296,
 "rev_ttm_cr": 27855.5590656,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -5248,11 +5248,11 @@
 "industry": "Software - Application"
 },
 "KRBL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "KRBL Limited",
-"mcap_cr": 9793.0543104,
+"mcap_cr": 9443.9972864,
 "rev_ttm_cr": 6225.6500736,
 "sector": "Consumer Defensive",
 "industry": "Packaged Foods"
@@ -5278,11 +5278,11 @@
 "industry": "Agricultural Inputs"
 },
 "KRISHNADEF.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Krishna Defence and Allied Industries Limited",
-"mcap_cr": 1801.1158528,
+"mcap_cr": 1979.5699712,
 "rev_ttm_cr": 261.3995008,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -5298,21 +5298,21 @@
 "industry": "Electronic Components"
 },
 "KRYSTAL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Krystal Integrated Services Limited",
-"mcap_cr": 820.5028864,
+"mcap_cr": 860.602368,
 "rev_ttm_cr": 1445.9710464,
 "sector": "Industrials",
 "industry": "Specialty Business Services"
 },
 "KSB.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "KSB Limited",
-"mcap_cr": 11258.597376,
+"mcap_cr": 11101.0906112,
 "rev_ttm_cr": 2848.728064,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -5348,21 +5348,21 @@
 "industry": "Steel"
 },
 "KSOLVES.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ksolves India Limited",
-"mcap_cr": 486.3867904,
+"mcap_cr": 479.5078656,
 "rev_ttm_cr": 164.5714048,
 "sector": "Technology",
 "industry": "Software - Application"
 },
 "KTKBANK.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "The Karnataka Bank Limited",
-"mcap_cr": 12912.4564992,
+"mcap_cr": 12233.2512256,
 "rev_ttm_cr": 4673.8604032,
 "sector": "Financial Services",
 "industry": "Banks - Regional"
@@ -5398,41 +5398,41 @@
 "industry": "Real Estate - Development"
 },
 "LANDSMILL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Landsmill Green Limited",
-"mcap_cr": 95.927264,
+"mcap_cr": 90.28448,
 "rev_ttm_cr": 8e-06,
 "sector": "Industrials",
 "industry": "Conglomerates"
 },
 "LASERPOWER.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Laser Power & Infra Limited",
-"mcap_cr": 2626.8530688,
+"mcap_cr": 2548.5275136,
 "rev_ttm_cr": 2406.7364864,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
 "LATTEYS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Latteys Industries Limited",
-"mcap_cr": 97.0529472,
+"mcap_cr": 99.4677696,
 "rev_ttm_cr": 146.768704,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "LCCPROJECT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "LCC PROJECTS LIMITED",
-"mcap_cr": 3582.6536448,
+"mcap_cr": 3566.432256,
 "rev_ttm_cr": 3681.7281024,
 "sector": "Industrials",
 "industry": "Infrastructure Operations"
@@ -5448,11 +5448,11 @@
 "industry": "Textile Manufacturing"
 },
 "LEMONTREE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Lemon Tree Hotels Limited",
-"mcap_cr": 10106.3507968,
+"mcap_cr": 9932.9368064,
 "rev_ttm_cr": 1530.5536512,
 "sector": "Consumer Cyclical",
 "industry": "Lodging"
@@ -5468,11 +5468,11 @@
 "industry": "Medical Instruments & Supplies"
 },
 "LGEINDIA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "LG Electronics India Limited",
-"mcap_cr": 120651.8022144,
+"mcap_cr": 119497.883648,
 "rev_ttm_cr": 26781.3404672,
 "sector": "Technology",
 "industry": "Consumer Electronics"
@@ -5488,11 +5488,11 @@
 "industry": "Apparel Manufacturing"
 },
 "LIKHITHA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Likhitha Infrastructure Limited",
-"mcap_cr": 753.1788288,
+"mcap_cr": 761.2312576,
 "rev_ttm_cr": 423.6852992,
 "sector": "Energy",
 "industry": "Oil & Gas Equipment & Services"
@@ -5558,11 +5558,11 @@
 "industry": "Real Estate - Development"
 },
 "LOKESHMACH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Lokesh Machines Limited",
-"mcap_cr": 788.6071296,
+"mcap_cr": 798.7426816,
 "rev_ttm_cr": 225.9149056,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -5578,11 +5578,11 @@
 "industry": "Medical Care Facilities"
 },
 "LT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Larsen & Toubro Limited",
-"mcap_cr": 564100.0189952,
+"mcap_cr": 577872.6453248,
 "rev_ttm_cr": 308589.1796992,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -5598,21 +5598,21 @@
 "industry": "Packaged Foods"
 },
 "LTM.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "LTM Limited",
-"mcap_cr": 124973.4688768,
+"mcap_cr": 129836.0172544,
 "rev_ttm_cr": 45488.2983936,
 "sector": "Technology",
 "industry": "Information Technology Services"
 },
 "LTTS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "L&T Technology Services Limited",
-"mcap_cr": 44799.5772928,
+"mcap_cr": 46881.1546624,
 "rev_ttm_cr": 11625.4998528,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -5628,31 +5628,31 @@
 "industry": "Auto Parts"
 },
 "LUMINO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "LUMINO INDUSTRIES LIMITED",
-"mcap_cr": 2708.396032,
+"mcap_cr": null,
 "rev_ttm_cr": 2277.6797184,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
 "LUPIN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Lupin Limited",
-"mcap_cr": 90342.8046848,
+"mcap_cr": 96534.5476608,
 "rev_ttm_cr": 30746.329088,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "M&M.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Mahindra & Mahindra Limited",
-"mcap_cr": 418753.806336,
+"mcap_cr": 420266.7966464,
 "rev_ttm_cr": 226585.870336,
 "sector": "Consumer Cyclical",
 "industry": "Auto Manufacturers"
@@ -5688,21 +5688,21 @@
 "industry": "Farm & Heavy Construction Machinery"
 },
 "MAHLIFE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Mahindra Lifespace Developers Limited",
-"mcap_cr": 6508.6058496,
+"mcap_cr": 6492.57984,
 "rev_ttm_cr": 2124.1225216,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
 },
 "MAHSEAMLES.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Maharashtra Seamless Limited",
-"mcap_cr": 6551.2230912,
+"mcap_cr": 6366.304256,
 "rev_ttm_cr": 4731.400192,
 "sector": "Basic Materials",
 "industry": "Steel"
@@ -5718,11 +5718,11 @@
 "industry": "Steel"
 },
 "MAMATA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Mamata Machinery Limited",
-"mcap_cr": 796.0623104,
+"mcap_cr": 810.827008,
 "rev_ttm_cr": 218.288896,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -5768,41 +5768,41 @@
 "industry": "Building Materials"
 },
 "MANINDS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Man Industries (India) Limited",
-"mcap_cr": 5351.1827456,
+"mcap_cr": 5302.4264192,
 "rev_ttm_cr": 4251.16672,
 "sector": "Basic Materials",
 "industry": "Steel"
 },
 "MANINFRA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Man Infraconstruction Limited",
-"mcap_cr": 4129.6064512,
+"mcap_cr": 4365.258752,
 "rev_ttm_cr": 742.7293184,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
 },
 "MANOMAY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Manomay Tex India Limited",
-"mcap_cr": 491.8280704,
+"mcap_cr": 514.7319296,
 "rev_ttm_cr": 812.8812032,
 "sector": "Consumer Cyclical",
 "industry": "Textile Manufacturing"
 },
 "MANYAVAR.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Vedant Fashions Limited",
-"mcap_cr": 11017.8623488,
+"mcap_cr": 11387.1896576,
 "rev_ttm_cr": 1461.8689536,
 "sector": "Consumer Cyclical",
 "industry": "Apparel Manufacturing"
@@ -5818,41 +5818,41 @@
 "industry": "Software - Infrastructure"
 },
 "MARICO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Marico Limited",
-"mcap_cr": 119354.884096,
+"mcap_cr": 118861.6339456,
 "rev_ttm_cr": 14793.9999744,
 "sector": "Consumer Defensive",
 "industry": "Household & Personal Products"
 },
 "MARINE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Marine Electricals (India) Limited",
-"mcap_cr": 5695.0382592,
+"mcap_cr": 5853.8745856,
 "rev_ttm_cr": 1151.5225088,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
 "MARKOLINES.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Markolines Pavement Technologies Limited",
-"mcap_cr": 358.0571648,
+"mcap_cr": 356.7249664,
 "rev_ttm_cr": 359.9828992,
 "sector": "Industrials",
 "industry": "Infrastructure Operations"
 },
 "MARSONS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Marsons Limited",
-"mcap_cr": 2731.0548992,
+"mcap_cr": 2617.468928,
 "rev_ttm_cr": 284.4192,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
@@ -5868,11 +5868,11 @@
 "industry": "Auto Manufacturers"
 },
 "MASTEK.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Mastek Limited",
-"mcap_cr": 4506.18368,
+"mcap_cr": 4525.7207808,
 "rev_ttm_cr": 3847.6099584,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -5898,11 +5898,11 @@
 "industry": "Confectioners"
 },
 "MAXESTATES.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Max Estates Limited",
-"mcap_cr": 9777.2060672,
+"mcap_cr": 10115.8182912,
 "rev_ttm_cr": 301.007104,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
@@ -5918,31 +5918,31 @@
 "industry": "Medical Care Facilities"
 },
 "MAXIND.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Max India Limited",
-"mcap_cr": 811.7499904,
+"mcap_cr": 849.63968,
 "rev_ttm_cr": 284.405888,
 "sector": "Healthcare",
 "industry": "Medical Care Facilities"
 },
 "MAZDA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Mazda Limited",
-"mcap_cr": 525.3558784,
+"mcap_cr": 562.8025856,
 "rev_ttm_cr": 273.5810048,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "MAZDOCK.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Mazagon Dock Shipbuilders Limited",
-"mcap_cr": 72648.7400448,
+"mcap_cr": 77852.3377664,
 "rev_ttm_cr": 12840.2702336,
 "sector": "Industrials",
 "industry": "Aerospace & Defense"
@@ -5958,11 +5958,11 @@
 "industry": "Agricultural Inputs"
 },
 "MBEL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "M & B Engineering Limited",
-"mcap_cr": 1622.5071104,
+"mcap_cr": 1588.5664256,
 "rev_ttm_cr": 1390.9900288,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
@@ -5978,11 +5978,11 @@
 "industry": "Copper"
 },
 "MCLOUD.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Magellanic Cloud Limited",
-"mcap_cr": 1331.2917504,
+"mcap_cr": 1357.7997312,
 "rev_ttm_cr": 762.6778112,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -5998,11 +5998,11 @@
 "industry": "Healthcare Plans"
 },
 "JISLDVREQS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jain Irrigation Systems Limited",
-"mcap_cr": 1301.2471808,
+"mcap_cr": 1392.9360384,
 "rev_ttm_cr": 6506.5701376,
 "sector": "Industrials",
 "industry": "Conglomerates"
@@ -10538,11 +10538,11 @@
 "industry": "Travel Services"
 },
 "CMLL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Caliber Mining and Logistics Limited",
-"mcap_cr": 3502.5076224,
+"mcap_cr": 3441.7082368,
 "rev_ttm_cr": 2232.0908288,
 "sector": "Energy",
 "industry": "Thermal Coal"
@@ -10718,17 +10718,17 @@
 "industry": "Oil & Gas Equipment & Services"
 },
 "APLLTD.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Alembic Pharmaceuticals Limited",
-"mcap_cr": 19986.538496,
+"mcap_cr": 19917.7404416,
 "rev_ttm_cr": 8477.2798464,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "KARAMTARA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "KARAMTARA ENGINEERING L",
@@ -10738,11 +10738,11 @@
 "industry": "Solar"
 },
 "KHANDSE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Khandwala Securities Limited",
-"mcap_cr": 25.0925104,
+"mcap_cr": 25.0467472,
 "rev_ttm_cr": 10.6647552,
 "sector": "Financial Services",
 "industry": "Capital Markets"
@@ -10948,101 +10948,101 @@
 "industry": "Leisure"
 },
 "EDELALTS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "EAAA India Alternatives Limited",
-"mcap_cr": 11781.4788096,
+"mcap_cr": 12200.4455424,
 "rev_ttm_cr": 1076.9522688,
 "sector": "Financial Services",
 "industry": "Asset Management"
 },
 "AVG.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "AVG Logistics Limited",
-"mcap_cr": 300.7884544,
+"mcap_cr": 299.385344,
 "rev_ttm_cr": 594.6488832,
 "sector": "Industrials",
 "industry": "Integrated Freight & Logistics"
 },
 "BLSPOLY.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "BLS Polymers Limited",
-"mcap_cr": 1645.3322752,
-"rev_ttm_cr": 409.4699008,
+"mcap_cr": 1636.0274944,
+"rev_ttm_cr": 410.5289984,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
 "CDSL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Central Depository Services (India) Limited",
-"mcap_cr": 29155.4983936,
+"mcap_cr": 30890.2002688,
 "rev_ttm_cr": 1356.6267392,
 "sector": "Financial Services",
 "industry": "Capital Markets"
 },
 "ELIN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Elin Electronics Limited",
-"mcap_cr": 387.5330816,
+"mcap_cr": 469.4538752,
 "rev_ttm_cr": 1393.8740224,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
 "GINNIFILA.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ginni Filaments Limited",
-"mcap_cr": 330.8662016,
+"mcap_cr": 319.4747392,
 "rev_ttm_cr": 376.2228992,
 "sector": "Consumer Cyclical",
 "industry": "Textile Manufacturing"
 },
 "HGS.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hinduja Global Solutions Limited",
-"mcap_cr": 1532.8433152,
+"mcap_cr": 1540.751872,
 "rev_ttm_cr": 4286.5999872,
 "sector": "Industrials",
 "industry": "Specialty Business Services"
 },
 "HMAAGRO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "HMA Agro Industries Limited",
-"mcap_cr": 2004.581376,
+"mcap_cr": 2105.2360704,
 "rev_ttm_cr": 8528.3446784,
 "sector": "Consumer Defensive",
 "industry": "Packaged Foods"
 },
 "SDBL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Som Distilleries & Breweries Limited",
-"mcap_cr": 1551.5674624,
+"mcap_cr": 1540.1329664,
 "rev_ttm_cr": 887.2897536,
 "sector": "Consumer Defensive",
 "industry": "Beverages - Brewers"
 },
 "SUMMITSEC.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Summit Securities Limited",
-"mcap_cr": 1458.7708416,
+"mcap_cr": 1598.0142592,
 "rev_ttm_cr": 168.1358976,
 "sector": "Financial Services",
 "industry": "Capital Markets"
@@ -11408,31 +11408,31 @@
 "industry": "Electrical Equipment & Parts"
 },
 "PGHH.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Procter & Gamble Hygiene and Health Care Limited",
-"mcap_cr": 23391.2057856,
+"mcap_cr": 23287.3312256,
 "rev_ttm_cr": 4239.7601792,
 "sector": "Consumer Defensive",
 "industry": "Household & Personal Products"
 },
 "PRUDENT.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Prudent Corporate Advisory Services Limited",
-"mcap_cr": 11879.9187968,
+"mcap_cr": 11921.32608,
 "rev_ttm_cr": 1464.4688896,
 "sector": "Financial Services",
 "industry": "Asset Management"
 },
 "ROTO.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Roto Pumps Limited",
-"mcap_cr": 1346.9367296,
+"mcap_cr": 1284.7848448,
 "rev_ttm_cr": 330.559104,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
@@ -11598,51 +11598,51 @@
 "industry": "Information Technology Services"
 },
 "AGIIL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "AGI Infra Limited",
-"mcap_cr": 4237.2296704,
+"mcap_cr": 4234.5222144,
 "rev_ttm_cr": 375.9015936,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
 },
 "CROWN.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Crown Lifters Limited",
-"mcap_cr": 115.8072832,
+"mcap_cr": 107.2770368,
 "rev_ttm_cr": 46.8286016,
 "sector": "Industrials",
 "industry": "Rental & Leasing Services"
 },
 "FINKURVE.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Finkurve Financial Services Limited",
-"mcap_cr": 866.930688,
+"mcap_cr": 907.369472,
 "rev_ttm_cr": 183.152,
 "sector": "Financial Services",
 "industry": "Credit Services"
 },
 "GANGESSECU.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Ganges Securities Limited",
-"mcap_cr": 110.5607424,
+"mcap_cr": 118.6237184,
 "rev_ttm_cr": 38.4718016,
 "sector": "Consumer Defensive",
 "industry": "Packaged Foods"
 },
 "TIIL.NS": {
-"updated": "2026-11-24",
+"updated": "2026-12-01",
 "v": 2,
 "fin_currency": "INR",
 "name": "Technocraft Industries (India) Limited",
-"mcap_cr": 6332.2853376,
+"mcap_cr": 6294.1958144,
 "rev_ttm_cr": 3141.9492352,
 "sector": "Industrials",
 "industry": "Tools & Accessories"
@@ -11706,5 +11706,25 @@
 "rev_ttm_cr": 58.4078976,
 "sector": "Consumer Cyclical",
 "industry": "Packaging & Containers"
+},
+"INFINIUM.NS": {
+"updated": "2026-12-01",
+"v": 2,
+"fin_currency": "INR",
+"name": "Infinium Pharmachem Limited",
+"mcap_cr": 347.425664,
+"rev_ttm_cr": null,
+"sector": null,
+"industry": null
+},
+"RBLBANK.NS": {
+"updated": "2026-12-01",
+"v": 2,
+"fin_currency": "INR",
+"name": "RBL Bank Limited",
+"mcap_cr": 61213.4813696,
+"rev_ttm_cr": 8556.7094784,
+"sector": "Financial Services",
+"industry": "Banks - Regional"
 }
 }
