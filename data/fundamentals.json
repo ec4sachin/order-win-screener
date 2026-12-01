@@ -11726,5 +11726,65 @@
 "rev_ttm_cr": 8556.7094784,
 "sector": "Financial Services",
 "industry": "Banks - Regional"
+},
+"BONDADA.NS": {
+"updated": "2026-12-01",
+"v": 2,
+"fin_currency": "INR",
+"name": "Bondada Engineering Limited",
+"mcap_cr": 2941.9855872,
+"rev_ttm_cr": 3041.4972928,
+"sector": "Industrials",
+"industry": "Engineering & Construction"
+},
+"KAJARIACER.NS": {
+"updated": "2026-12-01",
+"v": 2,
+"fin_currency": "INR",
+"name": "Kajaria Ceramics Limited",
+"mcap_cr": 19239.0250496,
+"rev_ttm_cr": 5337.9497984,
+"sector": "Industrials",
+"industry": "Building Products & Equipment"
+},
+"RELAXO.NS": {
+"updated": "2026-12-01",
+"v": 2,
+"fin_currency": "INR",
+"name": "Relaxo Footwears Limited",
+"mcap_cr": 6878.1727744,
+"rev_ttm_cr": 2825.8000896,
+"sector": "Consumer Cyclical",
+"industry": "Footwear & Accessories"
+},
+"SSRETAIL.NS": {
+"updated": "2026-12-01",
+"v": 2,
+"fin_currency": "INR",
+"name": "SS RETAIL LIMITED",
+"mcap_cr": 4883.3470464,
+"rev_ttm_cr": 3079.3760768,
+"sector": "Consumer Cyclical",
+"industry": "Specialty Retail"
+},
+"STAR.NS": {
+"updated": "2026-12-01",
+"v": 2,
+"fin_currency": "INR",
+"name": "Strides Pharma Science Limited",
+"mcap_cr": 8880.840704,
+"rev_ttm_cr": 5213.2569088,
+"sector": "Healthcare",
+"industry": "Drug Manufacturers - Specialty & Generic"
+},
+"TBZ.NS": {
+"updated": "2026-12-01",
+"v": 2,
+"fin_currency": "INR",
+"name": "Tribhovandas Bhimji Zaveri Limited",
+"mcap_cr": 3824.9992192,
+"rev_ttm_cr": 3437.4455296,
+"sector": "Consumer Cyclical",
+"industry": "Luxury Goods"
 }
 }
