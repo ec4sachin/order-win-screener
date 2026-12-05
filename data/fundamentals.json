@@ -2660,11 +2660,11 @@
 "industry": "Software - Infrastructure"
 },
 "EASEMYTRIP.NS": {
-"updated": "2026-11-29",
+"updated": "2026-12-06",
 "v": 2,
 "fin_currency": "INR",
 "name": "Easy Trip Planners Limited",
-"mcap_cr": 2410.7132928,
+"mcap_cr": 2386.8063744,
 "rev_ttm_cr": 596.2639872,
 "sector": "Consumer Cyclical",
 "industry": "Travel Services"
@@ -11238,11 +11238,11 @@
 "industry": "Auto Parts"
 },
 "AAVAS.NS": {
-"updated": "2026-11-29",
+"updated": "2026-12-06",
 "v": 2,
 "fin_currency": "INR",
 "name": "Aavas Financiers Limited",
-"mcap_cr": 8843.7972992,
+"mcap_cr": 8459.9390208,
 "rev_ttm_cr": 1648.257024,
 "sector": "Financial Services",
 "industry": "Mortgage Finance"
@@ -11856,5 +11856,15 @@
 "rev_ttm_cr": 968.5399552,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - General"
+},
+"BELDING.NS": {
+"updated": "2026-12-06",
+"v": 2,
+"fin_currency": "INR",
+"name": "Belding India Limited",
+"mcap_cr": 1068.3942912,
+"rev_ttm_cr": 6.8632,
+"sector": "Basic Materials",
+"industry": "Aluminum"
 }
 }
