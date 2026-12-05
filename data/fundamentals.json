@@ -11846,5 +11846,15 @@
 "rev_ttm_cr": 540.649984,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
+},
+"SYMBIOTEC.NS": {
+"updated": "2026-12-05",
+"v": 2,
+"fin_currency": "INR",
+"name": "SYMBIOTEC PHARMALAB LTD",
+"mcap_cr": 9863.3129984,
+"rev_ttm_cr": 968.5399552,
+"sector": "Healthcare",
+"industry": "Drug Manufacturers - General"
 }
 }
