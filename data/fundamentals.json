@@ -11866,5 +11866,15 @@
 "rev_ttm_cr": 6.8632,
 "sector": "Basic Materials",
 "industry": "Aluminum"
+},
+"CCAVENUE.NS": {
+"updated": "2026-12-07",
+"v": 2,
+"fin_currency": "INR",
+"name": "AvenuesAI Limited",
+"mcap_cr": 4374.5570816,
+"rev_ttm_cr": 10430.3706112,
+"sector": "Technology",
+"industry": "Software - Infrastructure"
 }
 }
