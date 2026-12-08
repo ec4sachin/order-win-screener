@@ -11896,5 +11896,15 @@
 "rev_ttm_cr": 3926.5067008,
 "sector": "Industrials",
 "industry": "Building Products & Equipment"
+},
+"LOTUSDEV.NS": {
+"updated": "2026-12-08",
+"v": 2,
+"fin_currency": "INR",
+"name": "Sri Lotus Developers and Realty Limited",
+"mcap_cr": 11042.7119616,
+"rev_ttm_cr": 932.4560384,
+"sector": "Industrials",
+"industry": "Engineering & Construction"
 }
 }
