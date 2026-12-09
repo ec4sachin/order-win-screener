@@ -38,8 +38,15 @@ nav a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 input,select{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
 input[type=search]{flex:1;min-width:160px}
+.mc{display:flex;align-items:center;gap:6px;flex-wrap:wrap;width:100%}
+.mc label{font-size:13px;color:var(--muted)}
+.mc input{width:118px}
+.mc button{font:inherit;font-size:13px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);cursor:pointer}
+.spark{display:block}
+.qlegend{font-size:12px;color:var(--muted);margin:0 2px 8px}
+.count{font-size:13px;color:var(--muted);margin:0 2px 8px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px}
-.list .row{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line);color:inherit}
+.list .row{display:grid;grid-template-columns:34px 1fr auto auto;gap:10px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line);color:inherit}
 .list .row:last-child{border-bottom:0}
 .list .row:hover{background:var(--bg)}
 .rank{color:var(--muted);font-size:13px;text-align:right}
@@ -52,6 +59,19 @@ input[type=search]{flex:1;min-width:160px}
 .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;letter-spacing:.02em;vertical-align:1px}
 .tag.big{background:var(--big-soft);color:var(--big)}
 .tag.mid{background:var(--mid-soft);color:var(--mid)}
+.tag.chk{background:var(--line);color:var(--ink)}
+.basis{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.03em;margin-top:3px;padding:1px 6px;border-radius:999px}
+.basis.rep{background:var(--accent-soft);color:var(--accent)}
+.basis.est{background:var(--line);color:var(--muted)}
+.pend{padding:14px;margin:12px 0}
+.pend .big{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.pend .big b{font-size:26px}
+.pend .big span{color:var(--muted);font-size:14px}
+.calc{margin:10px 0 0;padding:0;list-style:none;font-size:13.5px}
+.calc li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px solid var(--line)}
+.calc li.tot{font-weight:600}
+.calc b{white-space:nowrap}
+.note{font-size:12.5px;color:var(--muted);margin-top:8px}
 .tag.new{background:var(--accent-soft);color:var(--accent)}
 .order{padding:13px 14px;border-bottom:1px solid var(--line)}
 .order:last-child{border-bottom:0}
@@ -73,7 +93,9 @@ input[type=search]{flex:1;min-width:160px}
 .foot{color:var(--muted);font-size:12px;margin-top:18px}
 @media (max-width:560px){
   .kpis{grid-template-columns:repeat(2,1fr)}
-  .list .row{grid-template-columns:26px 1fr auto;padding:11px 12px}
+  .list .row{grid-template-columns:22px 1fr auto auto;gap:8px;padding:11px 10px}
+  .pct{min-width:70px}
+  .pct b{font-size:15px}
 }
 </style>
 </head>
@@ -98,14 +120,45 @@ const cr = v => v == null ? "—" : "₹" + (v >= 1000 ? Math.round(v).toLocaleS
 const pc = v => v == null ? "—" : v.toLocaleString("en-IN", {maximumFractionDigits: 1}) + "%";
 const fdate = s => { const d = new Date(s + "T00:00:00"); return d.toLocaleDateString("en-IN", {day: "2-digit", month: "short", year: "2-digit"}); };
 const tag = p => p == null ? "" : p >= D.big_pct ? '<span class="tag big">BIG</span>' : p >= D.meaningful_pct ? '<span class="tag mid">MEANINGFUL</span>' : "";
-let state = {q: "", sector: "", sort: "pct_rev", days: 7};
+let state = {q: "", sector: "", sort: "pend_pct", days: 7};
 try { Object.assign(state, JSON.parse(localStorage.getItem("owt") || "{}")); } catch (e) {}
+if (state.v !== 2) { state.sort = "pend_pct"; state.v = 2; }
 const save = () => { try { localStorage.setItem("owt", JSON.stringify(state)); } catch (e) {} };
+const mcHTML = () => `<div class="mc"><label>M.Cap ₹Cr</label>
+  <input type="number" id="mcmin" inputmode="numeric" min="0" placeholder="Min" value="${state.mcMin ?? ""}">
+  <label>to</label>
+  <input type="number" id="mcmax" inputmode="numeric" min="0" placeholder="Max" value="${state.mcMax ?? ""}">
+  <button id="mcclr" type="button">Clear</button></div>`;
+const mcOK = c => {
+  const lo = state.mcMin, hi = state.mcMax;
+  if (lo == null && hi == null) return true;
+  if (c.mcap_cr == null) return false;
+  return (lo == null || c.mcap_cr >= lo) && (hi == null || c.mcap_cr <= hi);
+};
+function spark(c) {
+  if (!c.q_val) return "";
+  const v = c.q_val.map(x => x || 0), n = c.q_n || [], L = D.q_labels || [];
+  const W = 64, H = 30, bw = W / v.length, max = Math.max(...v);
+  const bars = v.map((x, i) => {
+    const h = max ? Math.max(x ? 2 : 0, x / max * (H - 2)) : 0;
+    const last = i === v.length - 1;
+    const tip = `${L[i] || ""}: ${x ? cr(x) : (n[i] ? "value not disclosed" : "no orders")}${n[i] ? ` (${n[i]} order${n[i] > 1 ? "s" : ""})` : ""}${last ? " · quarter so far" : ""}`;
+    return h ? `<rect x="${i * bw + 1}" y="${H - h}" width="${bw - 2}" height="${h}" rx="1" fill="var(--bar)" opacity="${last ? .45 : 1}"><title>${esc(tip)}</title></rect>`
+             : `<rect x="${i * bw + 1}" y="${H - 1}" width="${bw - 2}" height="1" fill="var(--line)"><title>${esc(tip)}</title></rect>`;
+  }).join("");
+  return `<svg class="spark" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Order value, last ${v.length} quarters">${bars}</svg>`;
+}
+function bindMc(draw) {
+  const num = v => v === "" ? null : Math.max(0, +v);
+  $("#mcmin").oninput = e => { state.mcMin = num(e.target.value); save(); draw(); };
+  $("#mcmax").oninput = e => { state.mcMax = num(e.target.value); save(); draw(); };
+  $("#mcclr").onclick = () => { state.mcMin = state.mcMax = null; $("#mcmin").value = $("#mcmax").value = ""; save(); draw(); };
+}
 
 fetch("data.json?v=" + Date.now()).then(r => r.json()).then(d => {
   D = d; d.companies.forEach(c => byKey[c.key] = c);
   d.lastSeen = d.orders.reduce((m, o) => o.seen > m ? o.seen : m, "");
-  $("#sub").textContent = `Updated ${d.updated} IST · ${d.companies.length} companies · ${d.orders.length} orders in last ${d.lookback_days} days`;
+  $("#sub").textContent = `Updated ${d.updated} IST · ${d.companies.length} companies · ranked by unexecuted orders vs TTM revenue`;
   route();
 }).catch(() => { $("#app").innerHTML = '<div class="card empty">No data yet — run the GitHub workflow once with 365 days.</div>'; $("#sub").textContent = ""; });
 window.addEventListener("hashchange", route);
@@ -128,32 +181,42 @@ function ranking() {
       <input type="search" id="q" placeholder="Search company" value="${esc(state.q)}">
       <select id="sec"><option value="">All sectors</option>${sectors.map(s => `<option ${s === state.sector ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
       <select id="sort">
-        <option value="pct_rev">Orders % of TTM revenue</option>
-        <option value="pct_mcap">Orders % of market cap</option>
-        <option value="value_cr">Total order value</option>
+        <option value="pend_pct">Unexecuted orders % of revenue</option>
+        <option value="pend_cr">Unexecuted orders (₹)</option>
+        <option value="pct_rev">New orders ${D.lookback_days}d % of revenue</option>
+        <option value="pct_mcap">New orders ${D.lookback_days}d % of market cap</option>
+        <option value="value_cr">New orders ${D.lookback_days}d (₹)</option>
         <option value="n_recent">Orders in last ${D.recent_days} days</option>
       </select>
+      ${mcHTML()}
     </div>
+    <div class="count" id="cnt"></div>
+    ${D.q_labels ? `<div class="qlegend">Bars: order value per quarter, ${D.q_labels[0]} → ${D.q_labels[D.q_labels.length - 1]} (faded bar = current quarter so far)</div>` : ""}
     <div class="card list" id="list"></div>`;
   $("#sort").value = state.sort;
   const draw = () => {
     const q = state.q.toLowerCase();
-    let rows = D.companies.filter(c => (!q || (c.name + " " + (c.nse || "") + " " + (c.bse || "")).toLowerCase().includes(q)) && (!state.sector || c.sector === state.sector));
+    let rows = D.companies.filter(c => (!q || (c.name + " " + (c.nse || "") + " " + (c.bse || "")).toLowerCase().includes(q)) && (!state.sector || c.sector === state.sector) && mcOK(c));
+    $("#cnt").textContent = `${rows.length} of ${D.companies.length} companies`;
     const k = state.sort;
     rows.sort((a, b) => (a[k] == null) - (b[k] == null) || (b[k] || 0) - (a[k] || 0));
-    const max = Math.max(1, ...rows.map(r => r.pct_rev || 0).filter(v => v < 1000));
+    const pk = (k === "pct_rev" || k === "pct_mcap" || k === "value_cr" || k === "n_recent") ? (k === "pct_mcap" ? "pct_mcap" : "pct_rev") : "pend_pct";
+    const max = Math.max(1, ...rows.map(r => r[pk] || 0).filter(v => v < 2000));
     $("#list").innerHTML = rows.length ? rows.map((c, i) => `
       <a class="row" href="#c/${encodeURIComponent(c.key)}">
         <div class="rank num">${i + 1}</div>
         <div><div class="name">${esc(c.name)}</div>
-          <div class="meta">${c.n_orders} order${c.n_orders > 1 ? "s" : ""} · ${cr(c.value_cr)} · Rev ${cr(c.rev_ttm_cr)}${c.sector ? " · " + esc(c.sector) : ""}</div></div>
-        <div class="pct"><b class="num">${pc(c[k === "value_cr" || k === "n_recent" ? "pct_rev" : k])}</b>
-          <div class="barw"><i style="width:${Math.min(100, (c.pct_rev || 0) / max * 100)}%"></i></div></div>
+          <div class="meta">Unexecuted ${cr(c.pend_cr)} · Rev ${cr(c.rev_ttm_cr)} · MCap ${cr(c.mcap_cr)} · New ${D.lookback_days}d ${cr(c.value_cr)}${c.sector ? " · " + esc(c.sector) : ""}${c.n_check ? ` · <span class="tag chk">⚠ ${c.n_check} to check</span>` : ""}</div></div>
+        <div class="pct"><b class="num">${k === "pend_cr" ? cr(c.pend_cr) : pc(c[pk])}</b>
+          <div class="barw"><i style="width:${Math.min(100, (c[pk] || 0) / max * 100)}%"></i></div>
+          ${pk === "pend_pct" ? `<span class="basis ${c.pend_basis === "reported" ? "rep" : "est"}">${c.pend_basis === "reported" ? "REPORTED" : "EST."}</span>` : ""}</div>
+        <div>${spark(c)}</div>
       </a>`).join("") : '<div class="empty">No companies match.</div>';
   };
   $("#q").oninput = e => { state.q = e.target.value; save(); draw(); };
   $("#sec").onchange = e => { state.sector = e.target.value; save(); draw(); };
   $("#sort").onchange = e => { state.sort = e.target.value; save(); draw(); };
+  bindMc(draw);
   draw();
 }
 
@@ -161,8 +224,8 @@ function orderHTML(o, showCo) {
   const c = byKey[o.key] || {};
   return `<div class="order">
     <div class="otop">
-      <div>${showCo ? `<a class="name" href="#c/${encodeURIComponent(o.key)}">${esc(c.name)}</a> ` : ""}${o.seen === D.lastSeen ? '<span class="tag new">NEW</span> ' : ""}${tag(o.pct_rev)}
-        <div class="meta">${fdate(o.date)} · ${o.ex}${o.pct_rev != null ? " · " + pc(o.pct_rev) + " of revenue" : ""}</div></div>
+      <div>${showCo ? `<a class="name" href="#c/${encodeURIComponent(o.key)}">${esc(c.name)}</a> ` : ""}${o.seen === D.lastSeen ? '<span class="tag new">NEW</span> ' : ""}${o.chk ? '<span class="tag chk" title="Very large compared with the company — the value may be misread. Check the filing.">CHECK</span> ' : tag(o.pct_rev)}
+        <div class="meta">${fdate(o.date)} · ${o.ex}${o.pct_rev != null ? " · " + pc(o.pct_rev) + " of revenue" : ""}${o.value_cr != null && !o.chk ? ` · ~${cr(o.left_cr || 0)} left (${o.exec_m ? o.exec_m + " mo stated" : D.default_exec_months + " mo assumed"})` : ""}</div></div>
       <div class="oval num">${cr(o.value_cr)}</div>
     </div>
     <div class="ohead">${esc(o.headline)}</div>
@@ -175,6 +238,7 @@ function newOrders() {
     <div class="controls">
       <select id="days"><option value="1">Last 1 day</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select>
       <select id="min"><option value="0">All orders</option><option value="10">≥ 10% of revenue</option><option value="25">≥ 25% of revenue</option></select>
+      ${mcHTML()}
     </div>
     <div class="card" id="olist"></div>`;
   $("#days").value = String(state.days);
@@ -183,11 +247,12 @@ function newOrders() {
     const end = new Date(D.updated.slice(0, 10) + "T00:00:00");
     const from = new Date(end - (state.days - 1) * 864e5).toISOString().slice(0, 10);
     const min = +state.min || 0;
-    const rows = D.orders.filter(o => o.date >= from && (!min || (o.pct_rev || 0) >= min));
+    const rows = D.orders.filter(o => o.date >= from && (!min || (o.pct_rev || 0) >= min) && mcOK(byKey[o.key] || {}));
     $("#olist").innerHTML = rows.length ? rows.map(o => orderHTML(o, true)).join("") : '<div class="empty">No orders in this window.</div>';
   };
   $("#days").onchange = e => { state.days = +e.target.value; save(); draw(); };
   $("#min").onchange = e => { state.min = +e.target.value; save(); draw(); };
+  bindMc(draw);
   draw();
   window.scrollTo(0, 0);
 }
@@ -202,11 +267,12 @@ function company(key) {
   links.push(`<a href="https://www.screener.in/company/${encodeURIComponent(c.nse || c.bse)}/" target="_blank" rel="noopener">Screener.in ↗</a>`);
   $("#app").innerHTML = `
     <a class="back" href="javascript:history.back()">← Back</a>
-    <h2 class="cname">${esc(c.name)} ${c.rank ? `<span class="tag mid">#${c.rank} by % of revenue</span>` : ""}</h2>
+    <h2 class="cname">${esc(c.name)} ${c.rank ? `<span class="tag mid">#${c.rank} by unexecuted orders</span>` : ""}</h2>
     <div class="meta">${[c.sector, c.industry].filter(Boolean).map(esc).join(" · ")}</div>
     <div class="links">${links.join("")}</div>
+    ${pendHTML(c)}
     <div class="kpis">
-      <div class="card kpi"><div class="l">Orders ${D.lookback_days}d % of TTM revenue</div><div class="v num">${pc(c.pct_rev)}</div></div>
+      <div class="card kpi"><div class="l">New orders ${D.lookback_days}d % of TTM revenue</div><div class="v num">${pc(c.pct_rev)}</div></div>
       <div class="card kpi"><div class="l">Order value (${D.lookback_days}d)</div><div class="v num">${cr(c.value_cr)}</div></div>
       <div class="card kpi"><div class="l">TTM revenue</div><div class="v num">${cr(c.rev_ttm_cr)}</div></div>
       <div class="card kpi"><div class="l">Market cap</div><div class="v num">${cr(c.mcap_cr)}</div></div>
@@ -217,6 +283,29 @@ function company(key) {
     <div class="sec">All orders (${os.length})</div>
     <div class="card">${os.map(o => orderHTML(o, false)).join("")}</div>`;
   window.scrollTo(0, 0);
+}
+
+function pendHTML(c) {
+  const yrs = c.pend_pct != null ? (c.pend_pct / 100).toLocaleString("en-IN", {maximumFractionDigits: 1}) : null;
+  let calc, note;
+  if (c.pend_basis === "reported") {
+    calc = `<ul class="calc">
+      <li><span>Order book reported as on ${fdate(c.ob_date)} (${esc(c.ob_src || "filing")})${c.ob_url ? ` <a href="${esc(c.ob_url)}" target="_blank" rel="noopener">↗</a>` : ""}</span><b class="num">${cr(c.ob_cr)}</b></li>
+      <li><span>+ New orders announced after that date</span><b class="num">${cr(c.new_after_cr || 0)}</b></li>
+      <li><span>− Executed since (TTM revenue × ${Math.round((new Date(D.updated.slice(0, 10)) - new Date(c.ob_date)) / 864e5)} days ÷ 365)</span><b class="num">${cr(c.exec_since_cr || 0)}</b></li>
+      <li class="tot"><span>= Unexecuted order book now (approx.)</span><b class="num">${cr(c.pend_cr)}</b></li></ul>`;
+    note = c.ob_snip ? `From the filing: “…${esc(c.ob_snip)}…”` : "";
+  } else {
+    calc = `<ul class="calc">
+      <li><span>Sum of what is left of each order since ${fdate(D.history_from)}</span><b class="num">${cr(c.est_cr)}</b></li></ul>`;
+    note = `No recent order book reported by the company yet, so this is estimated: each order's value minus the part executed so far, spread evenly over its execution period (${D.default_exec_months} months when the filing doesn't say). Orders the company won before ${fdate(D.history_from)} or never announced are not included.`;
+  }
+  if (c.n_excluded) note += ` ${c.n_excluded} order${c.n_excluded > 1 ? "s" : ""} tagged CHECK ${c.n_excluded > 1 ? "are" : "is"} left out until verified.`;
+  if (c.ob_ignored) note += ` A ${esc(c.ob_ignored)}, so it isn't used.`;
+  return `<div class="card pend">
+    <h3 class="sec" style="margin:0 0 6px">Unexecuted order book <span class="basis ${c.pend_basis === "reported" ? "rep" : "est"}">${c.pend_basis === "reported" ? "REPORTED" : "ESTIMATED"}</span></h3>
+    <div class="big"><b class="num">${cr(c.pend_cr)}</b>${c.pend_pct != null ? `<span>= <b class="num">${pc(c.pend_pct)}</b> of TTM revenue · about ${yrs} years of revenue</span>` : `<span>TTM revenue not available</span>`}</div>
+    ${calc}<div class="note">${note}</div></div>`;
 }
 
 function monthChart(os) {

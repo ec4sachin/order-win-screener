@@ -2,7 +2,8 @@ name: Daily order scan
 
 on:
   schedule:
-    - cron: "23 15 * * *"      # every day at 20:53 IST (after most evening filings)
+    - cron: "30 1 * * *"       # 7:00 AM IST  (01:30 UTC)
+    - cron: "30 10 * * *"      # 4:00 PM IST  (10:30 UTC)
   workflow_dispatch:
     inputs:
       days:
@@ -11,6 +12,13 @@ on:
       max_pdfs:
         description: "PDFs to open for missing order values"
         default: "150"
+      max_ob_pdfs:
+        description: "Results / investor presentation PDFs to read for reported order books"
+        default: "60"
+      telegram_test:
+        description: "Only send a Telegram test message (no scan)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,12 +38,29 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Self-test (stops the scan if a known mistake comes back)
+        run: python -m screener.selftest
+      - name: Telegram test message
+        if: ${{ github.event.inputs.telegram_test == 'true' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m screener.telegram --test
       - name: Scan BSE + NSE and rebuild dashboard data
-        run: python -m screener.run --days "${{ github.event.inputs.days || '4' }}" --max-pdfs "${{ github.event.inputs.max_pdfs || '150' }}"
+        if: ${{ github.event.inputs.telegram_test != 'true' }}
+        run: python -m screener.run --days "${{ github.event.inputs.days || '4' }}" --max-pdfs "${{ github.event.inputs.max_pdfs || '150' }}" --max-ob-pdfs "${{ github.event.inputs.max_ob_pdfs || '60' }}"
+      - name: Telegram alerts (orders ≥ 20% of revenue)
+        if: ${{ github.event.inputs.telegram_test != 'true' }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m screener.telegram
       - name: Save results
         run: |
           git config user.name "order-bot"
           git config user.email "order-bot@users.noreply.github.com"
           git add data docs/data.json
           git diff --staged --quiet || git commit -m "Order scan $(TZ=Asia/Kolkata date '+%d-%b-%Y %H:%M')"
+          git pull --rebase origin main   # in case files were changed on GitHub while the scan ran
           git push
