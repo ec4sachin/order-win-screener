@@ -11916,5 +11916,15 @@
 "rev_ttm_cr": 6375.1979008,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
+},
+"SWARA.NS": {
+"updated": "2026-12-09",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 1163.9000064,
+"sector": "Consumer Defensive",
+"industry": "Household & Personal Products"
 }
 }
