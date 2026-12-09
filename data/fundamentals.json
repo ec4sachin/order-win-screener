@@ -3410,12 +3410,12 @@
 "industry": "Airports & Air Services"
 },
 "GNFC.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-09",
 "v": 2,
 "fin_currency": "INR",
 "name": "Gujarat Narmada Valley Fertilizers & Chemicals Limited",
-"mcap_cr": 8026.6354688,
-"rev_ttm_cr": 8409.9997696,
+"mcap_cr": 6544.738304,
+"rev_ttm_cr": 9215.2496128,
 "sector": "Basic Materials",
 "industry": "Chemicals"
 },
@@ -11906,5 +11906,15 @@
 "rev_ttm_cr": 932.4560384,
 "sector": "Industrials",
 "industry": "Engineering & Construction"
+},
+"DLF.NS": {
+"updated": "2026-12-09",
+"v": 2,
+"fin_currency": "INR",
+"name": "DLF Limited",
+"mcap_cr": 195054.5608704,
+"rev_ttm_cr": 6375.1979008,
+"sector": "Real Estate",
+"industry": "Real Estate - Development"
 }
 }
