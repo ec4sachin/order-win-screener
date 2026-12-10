@@ -840,12 +840,12 @@
 "industry": "Lodging"
 },
 "ASIANPAINT.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-10",
 "v": 2,
 "fin_currency": "INR",
 "name": "Asian Paints Limited",
-"mcap_cr": 223431.22944,
-"rev_ttm_cr": 37186.92864,
+"mcap_cr": 246584.180736,
+"rev_ttm_cr": 38632.1711104,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
 },
@@ -4600,12 +4600,12 @@
 "industry": "Steel"
 },
 "JAINREC.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-10",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jain Resource Recycling Limited",
-"mcap_cr": 9857.376256,
-"rev_ttm_cr": 10718.3210496,
+"mcap_cr": 9722.7931648,
+"rev_ttm_cr": 11941.593088,
 "sector": "Basic Materials",
 "industry": "Other Industrial Metals & Mining"
 },
@@ -11926,5 +11926,35 @@
 "rev_ttm_cr": 1163.9000064,
 "sector": "Consumer Defensive",
 "industry": "Household & Personal Products"
+},
+"ENCUBE.NS": {
+"updated": "2026-12-10",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 1848.699904,
+"sector": "Healthcare",
+"industry": "Drug Manufacturers - Specialty & Generic"
+},
+"TTL.NS": {
+"updated": "2026-12-10",
+"v": 2,
+"fin_currency": "INR",
+"name": "T.T. Limited",
+"mcap_cr": 169.9686016,
+"rev_ttm_cr": 192.4669952,
+"sector": "Consumer Cyclical",
+"industry": "Textile Manufacturing"
+},
+"ZICOM.NS": {
+"updated": "2026-12-10",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": null,
+"sector": null,
+"industry": null
 }
 }
