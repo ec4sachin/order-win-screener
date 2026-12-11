@@ -2060,12 +2060,12 @@
 "industry": "Electrical Equipment & Parts"
 },
 "COROMANDEL.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-11",
 "v": 2,
 "fin_currency": "INR",
 "name": "Coromandel International Limited",
-"mcap_cr": 52166.1710336,
-"rev_ttm_cr": 32602.0104192,
+"mcap_cr": 58721.3832192,
+"rev_ttm_cr": 33242.0087808,
 "sector": "Basic Materials",
 "industry": "Agricultural Inputs"
 },
@@ -4290,12 +4290,12 @@
 "industry": "Real Estate Services"
 },
 "INDOAMIN.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-11",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indo Amines Limited",
-"mcap_cr": 977.7544192,
-"rev_ttm_cr": 1246.715904,
+"mcap_cr": 818.5698816,
+"rev_ttm_cr": 1354.7339776,
 "sector": "Basic Materials",
 "industry": "Chemicals"
 },
@@ -5858,12 +5858,12 @@
 "industry": "Electrical Equipment & Parts"
 },
 "MARUTI.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-11",
 "v": 2,
 "fin_currency": "INR",
 "name": "Maruti Suzuki India Limited",
-"mcap_cr": 360776.9382912,
-"rev_ttm_cr": 197180.6011392,
+"mcap_cr": 432303.5316224,
+"rev_ttm_cr": 208191.8943232,
 "sector": "Consumer Cyclical",
 "industry": "Auto Manufacturers"
 },
@@ -9078,12 +9078,12 @@
 "industry": "Beverages - Wineries & Distilleries"
 },
 "SUNDRMFAST.NS": {
-"updated": "2026-10-21",
+"updated": "2026-12-11",
 "v": 2,
 "fin_currency": "INR",
 "name": "Sundram Fasteners Limited",
-"mcap_cr": 23002.750976,
-"rev_ttm_cr": 6601.4998528,
+"mcap_cr": 22571.9877632,
+"rev_ttm_cr": 7064.9798656,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
 },
@@ -11956,5 +11956,35 @@
 "rev_ttm_cr": null,
 "sector": null,
 "industry": null
+},
+"INTEGRIS.NS": {
+"updated": "2026-12-11",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 2828.6500864,
+"sector": "Healthcare",
+"industry": "Medical Devices"
+},
+"RUBICON.NS": {
+"updated": "2026-12-11",
+"v": 2,
+"fin_currency": "INR",
+"name": "Rubicon Research Limited",
+"mcap_cr": 32773.4329344,
+"rev_ttm_cr": 2100.1650176,
+"sector": "Healthcare",
+"industry": "Drug Manufacturers - General"
+},
+"TMCINDIA.NS": {
+"updated": "2026-12-11",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 417.2349952,
+"sector": "",
+"industry": ""
 }
 }
