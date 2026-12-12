@@ -6648,12 +6648,12 @@
 "industry": "Software - Application"
 },
 "NTPC.NS": {
-"updated": "2026-10-21",
+"updated": "2026-12-12",
 "v": 2,
 "fin_currency": "INR",
 "name": "NTPC Limited",
-"mcap_cr": 299627.0006272,
-"rev_ttm_cr": 191061.2426752,
+"mcap_cr": 308547.944448,
+"rev_ttm_cr": 200547.1461376,
 "sector": "Utilities",
 "industry": "Utilities - Regulated Electric"
 },
@@ -11986,5 +11986,25 @@
 "rev_ttm_cr": 417.2349952,
 "sector": "",
 "industry": ""
+},
+"PARASHLTH.NS": {
+"updated": "2026-12-12",
+"v": 2,
+"fin_currency": "INR",
+"name": "Paras Healthcare Limited",
+"mcap_cr": 10095.1711744,
+"rev_ttm_cr": 1802.6129408,
+"sector": "Healthcare",
+"industry": "Medical Care Facilities"
+},
+"TRAVELPLUS.NS": {
+"updated": "2026-12-12",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 1010.9509632,
+"sector": "Consumer Cyclical",
+"industry": "Travel Services"
 }
 }
