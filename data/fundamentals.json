@@ -12006,5 +12006,25 @@
 "rev_ttm_cr": 1010.9509632,
 "sector": "Consumer Cyclical",
 "industry": "Travel Services"
+},
+"HUBTOWN.NS": {
+"updated": "2026-12-14",
+"v": 2,
+"fin_currency": "INR",
+"name": "Hubtown Limited",
+"mcap_cr": 3393.5056896,
+"rev_ttm_cr": 876.2202112,
+"sector": "Real Estate",
+"industry": "Real Estate - Development"
+},
+"TECILCHEM.NS": {
+"updated": "2026-12-14",
+"v": 2,
+"fin_currency": "INR",
+"name": "Tecil Chemicals and Hydro Power Ltd.",
+"mcap_cr": 19.0585184,
+"rev_ttm_cr": null,
+"sector": "Financial Services",
+"industry": "Shell Companies"
 }
 }
