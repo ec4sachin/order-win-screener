@@ -240,11 +240,11 @@
 "industry": "Utilities - Independent Power Producers"
 },
 "ADANIENT.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "Adani Enterprises Limited",
-"mcap_cr": 353714.176,
+"mcap_cr": 335100.4839936,
 "rev_ttm_cr": 127398.4974848,
 "sector": "Energy",
 "industry": "Thermal Coal"
@@ -730,11 +730,11 @@
 "industry": "Engineering & Construction"
 },
 "ARKADE.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "Arkade Developers Limited",
-"mcap_cr": 2122.1351424,
+"mcap_cr": 2313.368576,
 "rev_ttm_cr": 684.9216,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
@@ -1260,14 +1260,14 @@
 "industry": "Electrical Equipment & Parts"
 },
 "BBOX.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "Black Box Limited",
-"mcap_cr": 15885.361152,
-"rev_ttm_cr": 6653.609984,
+"mcap_cr": 19158.5140736,
+"rev_ttm_cr": 7005.3199872,
 "sector": "Technology",
-"industry": "Software - Application"
+"industry": "Information Technology Services"
 },
 "BCLIND.NS": {
 "updated": "2026-12-08",
@@ -7048,11 +7048,11 @@
 "industry": "Department Stores"
 },
 "PATINTLOG.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "Patel Integrated Logistics Limited",
-"mcap_cr": 76.2526656,
+"mcap_cr": 75.7391808,
 "rev_ttm_cr": 408.7362048,
 "sector": "Industrials",
 "industry": "Integrated Freight & Logistics"
@@ -9058,11 +9058,11 @@
 "industry": "Specialty Chemicals"
 },
 "SUKHJITS.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "The Sukhjit Starch & Chemicals Limited",
-"mcap_cr": 587.6059136,
+"mcap_cr": 535.5221504,
 "rev_ttm_cr": 1555.8245376,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -10018,11 +10018,11 @@
 "industry": "Beverages - Non-Alcoholic"
 },
 "VEDL.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "Vedanta Limited",
-"mcap_cr": 92895.2352768,
+"mcap_cr": 91368.456192,
 "rev_ttm_cr": 94172.9972224,
 "sector": "Basic Materials",
 "industry": "Other Industrial Metals & Mining"
@@ -10928,21 +10928,21 @@
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "WOCKPHARMA.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "Wockhardt Limited",
-"mcap_cr": 38986.6717184,
+"mcap_cr": 37894.5896448,
 "rev_ttm_cr": 3840.0,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "WONDERLA.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "Wonderla Holidays Limited",
-"mcap_cr": 3154.217984,
+"mcap_cr": 3090.7529216,
 "rev_ttm_cr": 629.5742976,
 "sector": "Consumer Cyclical",
 "industry": "Leisure"
@@ -11248,21 +11248,21 @@
 "industry": "Mortgage Finance"
 },
 "ICICIBANK.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "ICICI Bank Limited",
-"mcap_cr": 1195055.251456,
+"mcap_cr": 1203108.839424,
 "rev_ttm_cr": 212121.485312,
 "sector": "Financial Services",
 "industry": "Banks - Regional"
 },
 "KRONOX.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kronox Lab Sciences Limited",
-"mcap_cr": 730.9488128,
+"mcap_cr": 720.9307136,
 "rev_ttm_cr": 106.6209024,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -11398,11 +11398,11 @@
 "industry": "Communication Equipment"
 },
 "MVELECTRO.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "MV Electrosystems Limited",
-"mcap_cr": 1991.9118336,
+"mcap_cr": 1961.6280576,
 "rev_ttm_cr": 55.268,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
@@ -11588,11 +11588,11 @@
 "industry": "Integrated Freight & Logistics"
 },
 "CAMS.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "Computer Age Management Services Limited",
-"mcap_cr": 18265.9874816,
+"mcap_cr": 18106.851328,
 "rev_ttm_cr": 1594.8544,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -11868,11 +11868,11 @@
 "industry": "Aluminum"
 },
 "CCAVENUE.NS": {
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "v": 2,
 "fin_currency": "INR",
 "name": "AvenuesAI Limited",
-"mcap_cr": 4374.5570816,
+"mcap_cr": 4118.8651008,
 "rev_ttm_cr": 10430.3706112,
 "sector": "Technology",
 "industry": "Software - Infrastructure"
