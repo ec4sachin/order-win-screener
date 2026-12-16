@@ -5728,12 +5728,12 @@
 "industry": "Specialty Industrial Machinery"
 },
 "MANAKCOAT.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-16",
 "v": 2,
 "fin_currency": "INR",
 "name": "Manaksia Coated Metals & Industries Limited",
-"mcap_cr": 1384.963072,
-"rev_ttm_cr": 896.8203264,
+"mcap_cr": 2330.9187072,
+"rev_ttm_cr": 995.1855616,
 "sector": "Industrials",
 "industry": "Metal Fabrication"
 },
@@ -12056,5 +12056,25 @@
 "rev_ttm_cr": 728.1019904,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
+},
+"JIOFIN.NS": {
+"updated": "2026-12-16",
+"v": 2,
+"fin_currency": "INR",
+"name": "Jio Financial Services Limited",
+"mcap_cr": 144292.8918528,
+"rev_ttm_cr": 3999.2799232,
+"sector": "Financial Services",
+"industry": "Asset Management"
+},
+"VAML.NS": {
+"updated": "2026-12-16",
+"v": 2,
+"fin_currency": "INR",
+"name": "Vedanta Aluminium Metal Limited",
+"mcap_cr": 150153.8287616,
+"rev_ttm_cr": 13255.000064,
+"sector": "Basic Materials",
+"industry": "Aluminum"
 }
 }
