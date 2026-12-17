@@ -10218,12 +10218,12 @@
 "industry": "Department Stores"
 },
 "VOLTAMP.NS": {
-"updated": "2026-10-21",
+"updated": "2026-12-17",
 "v": 2,
 "fin_currency": "INR",
 "name": "Voltamp Transformers Limited",
-"mcap_cr": 10531.92192,
-"rev_ttm_cr": 2277.4474752,
+"mcap_cr": 9579.3954816,
+"rev_ttm_cr": 2479.0767616,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
@@ -12076,5 +12076,25 @@
 "rev_ttm_cr": 13255.000064,
 "sector": "Basic Materials",
 "industry": "Aluminum"
+},
+"ALPHAGEO.NS": {
+"updated": "2026-12-17",
+"v": 2,
+"fin_currency": "INR",
+"name": "Alphageo (India) Limited",
+"mcap_cr": 137.084352,
+"rev_ttm_cr": 170.376,
+"sector": "Energy",
+"industry": "Oil & Gas Equipment & Services"
+},
+"JSFB.NS": {
+"updated": "2026-12-17",
+"v": 2,
+"fin_currency": "INR",
+"name": "Jana Small Finance Bank Limited",
+"mcap_cr": 4020.0065024,
+"rev_ttm_cr": 3124.5017088,
+"sector": "Financial Services",
+"industry": "Banks - Regional"
 }
 }
