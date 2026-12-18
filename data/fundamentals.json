@@ -1580,12 +1580,12 @@
 "industry": "Solar"
 },
 "BOSCHLTD.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-18",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bosch Limited",
 "mcap_cr": null,
-"rev_ttm_cr": 20861.0000896,
+"rev_ttm_cr": 22773.2996096,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
 },
@@ -12096,5 +12096,25 @@
 "rev_ttm_cr": 3124.5017088,
 "sector": "Financial Services",
 "industry": "Banks - Regional"
+},
+"ATOMBERG.NS": {
+"updated": "2026-12-18",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 1293.7669632,
+"sector": "Technology",
+"industry": "Consumer Electronics"
+},
+"PCBL.NS": {
+"updated": "2026-12-18",
+"v": 2,
+"fin_currency": "INR",
+"name": "PCBL Chemical Limited",
+"mcap_cr": 9818.8591104,
+"rev_ttm_cr": 8859.4997248,
+"sector": "Basic Materials",
+"industry": "Specialty Chemicals"
 }
 }
