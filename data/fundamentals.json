@@ -12136,5 +12136,35 @@
 "rev_ttm_cr": 6252.8299008,
 "sector": "Consumer Cyclical",
 "industry": "Lodging"
+},
+"HISARMETAL.NS": {
+"updated": "2026-12-19",
+"v": 2,
+"fin_currency": "INR",
+"name": "Hisar Metal Industries Limited",
+"mcap_cr": 77.8571968,
+"rev_ttm_cr": 277.1668992,
+"sector": "Basic Materials",
+"industry": "Steel"
+},
+"MBECL.NS": {
+"updated": "2026-12-19",
+"v": 2,
+"fin_currency": "INR",
+"name": "McNally Bharat Engineering Company Limited",
+"mcap_cr": 1149.8334208,
+"rev_ttm_cr": 74.8020992,
+"sector": "Industrials",
+"industry": "Engineering & Construction"
+},
+"WCIL.NS": {
+"updated": "2026-12-19",
+"v": 2,
+"fin_currency": "INR",
+"name": "Western Carriers (India) Limited",
+"mcap_cr": 774.8596224,
+"rev_ttm_cr": 1887.2989696,
+"sector": "Industrials",
+"industry": "Integrated Freight & Logistics"
 }
 }
