@@ -240,11 +240,11 @@
 "industry": "Utilities - Independent Power Producers"
 },
 "ADANIENT.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Adani Enterprises Limited",
-"mcap_cr": 335100.4839936,
+"mcap_cr": 307186.7355136,
 "rev_ttm_cr": 127398.4974848,
 "sector": "Energy",
 "industry": "Thermal Coal"
@@ -730,11 +730,11 @@
 "industry": "Engineering & Construction"
 },
 "ARKADE.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Arkade Developers Limited",
-"mcap_cr": 2313.368576,
+"mcap_cr": 2256.741376,
 "rev_ttm_cr": 684.9216,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
@@ -1260,11 +1260,11 @@
 "industry": "Electrical Equipment & Parts"
 },
 "BBOX.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Black Box Limited",
-"mcap_cr": 19158.5140736,
+"mcap_cr": 19885.7818112,
 "rev_ttm_cr": 7005.3199872,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -7048,11 +7048,11 @@
 "industry": "Department Stores"
 },
 "PATINTLOG.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Patel Integrated Logistics Limited",
-"mcap_cr": 75.7391808,
+"mcap_cr": 71.9522176,
 "rev_ttm_cr": 408.7362048,
 "sector": "Industrials",
 "industry": "Integrated Freight & Logistics"
@@ -9058,11 +9058,11 @@
 "industry": "Specialty Chemicals"
 },
 "SUKHJITS.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "The Sukhjit Starch & Chemicals Limited",
-"mcap_cr": 535.5221504,
+"mcap_cr": 512.8077824,
 "rev_ttm_cr": 1555.8245376,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -10018,11 +10018,11 @@
 "industry": "Beverages - Non-Alcoholic"
 },
 "VEDL.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Vedanta Limited",
-"mcap_cr": 91368.456192,
+"mcap_cr": 87881.4691328,
 "rev_ttm_cr": 94172.9972224,
 "sector": "Basic Materials",
 "industry": "Other Industrial Metals & Mining"
@@ -10928,21 +10928,21 @@
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "WOCKPHARMA.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Wockhardt Limited",
-"mcap_cr": 37894.5896448,
+"mcap_cr": 37475.3067008,
 "rev_ttm_cr": 3840.0,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "WONDERLA.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Wonderla Holidays Limited",
-"mcap_cr": 3090.7529216,
+"mcap_cr": 3017.767936,
 "rev_ttm_cr": 629.5742976,
 "sector": "Consumer Cyclical",
 "industry": "Leisure"
@@ -11248,21 +11248,21 @@
 "industry": "Mortgage Finance"
 },
 "ICICIBANK.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "ICICI Bank Limited",
-"mcap_cr": 1203108.839424,
+"mcap_cr": 1171017.2758016,
 "rev_ttm_cr": 212121.485312,
 "sector": "Financial Services",
 "industry": "Banks - Regional"
 },
 "KRONOX.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kronox Lab Sciences Limited",
-"mcap_cr": 720.9307136,
+"mcap_cr": 671.5824128,
 "rev_ttm_cr": 106.6209024,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -11398,11 +11398,11 @@
 "industry": "Communication Equipment"
 },
 "MVELECTRO.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "MV Electrosystems Limited",
-"mcap_cr": 1961.6280576,
+"mcap_cr": 1964.9021952,
 "rev_ttm_cr": 55.268,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
@@ -11588,11 +11588,11 @@
 "industry": "Integrated Freight & Logistics"
 },
 "CAMS.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Computer Age Management Services Limited",
-"mcap_cr": 18106.851328,
+"mcap_cr": 18391.5593728,
 "rev_ttm_cr": 1594.8544,
 "sector": "Technology",
 "industry": "Information Technology Services"
@@ -11868,11 +11868,11 @@
 "industry": "Aluminum"
 },
 "CCAVENUE.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "AvenuesAI Limited",
-"mcap_cr": 4118.8651008,
+"mcap_cr": 4013.2530176,
 "rev_ttm_cr": 10430.3706112,
 "sector": "Technology",
 "industry": "Software - Infrastructure"
@@ -12008,21 +12008,21 @@
 "industry": "Travel Services"
 },
 "HUBTOWN.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Hubtown Limited",
-"mcap_cr": 3393.5056896,
+"mcap_cr": 4739.9886848,
 "rev_ttm_cr": 876.2202112,
 "sector": "Real Estate",
 "industry": "Real Estate - Development"
 },
 "TECILCHEM.NS": {
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "v": 2,
 "fin_currency": "INR",
 "name": "Tecil Chemicals and Hydro Power Ltd.",
-"mcap_cr": 19.0585184,
+"mcap_cr": 27.7438944,
 "rev_ttm_cr": null,
 "sector": "Financial Services",
 "industry": "Shell Companies"
