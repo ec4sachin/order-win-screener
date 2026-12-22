@@ -12186,5 +12186,15 @@
 "rev_ttm_cr": 10331.1998976,
 "sector": "Consumer Cyclical",
 "industry": "Textile Manufacturing"
+},
+"VIKASLIFE.NS": {
+"updated": "2026-12-22",
+"v": 2,
+"fin_currency": "INR",
+"name": "Vikas Lifecare Limited",
+"mcap_cr": 196.9128576,
+"rev_ttm_cr": 490.333696,
+"sector": "Consumer Defensive",
+"industry": "Farm Products"
 }
 }
