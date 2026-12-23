@@ -5618,12 +5618,12 @@
 "industry": "Information Technology Services"
 },
 "LUMAXTECH.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-23",
 "v": 2,
 "fin_currency": "INR",
 "name": "Lumax Auto Technologies Limited",
-"mcap_cr": 12969.730048,
-"rev_ttm_cr": 5207.5732992,
+"mcap_cr": 17588.0962048,
+"rev_ttm_cr": 5606.7162112,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
 },
@@ -12196,5 +12196,35 @@
 "rev_ttm_cr": 490.333696,
 "sector": "Consumer Defensive",
 "industry": "Farm Products"
+},
+"CUBEXTUB.NS": {
+"updated": "2026-12-23",
+"v": 2,
+"fin_currency": "INR",
+"name": "Cubex Tubings Limited",
+"mcap_cr": 306.4117504,
+"rev_ttm_cr": 303.1051008,
+"sector": "Basic Materials",
+"industry": "Copper"
+},
+"HAPPYFORGE.NS": {
+"updated": "2026-12-23",
+"v": 2,
+"fin_currency": "INR",
+"name": "Happy Forgings Limited",
+"mcap_cr": 17159.2187904,
+"rev_ttm_cr": 1765.318656,
+"sector": "Industrials",
+"industry": "Metal Fabrication"
+},
+"HITECHCORP.NS": {
+"updated": "2026-12-23",
+"v": 2,
+"fin_currency": "INR",
+"name": "Hitech Corporation Limited",
+"mcap_cr": 721.3793792,
+"rev_ttm_cr": 748.3275776,
+"sector": "Consumer Cyclical",
+"industry": "Packaging & Containers"
 }
 }
