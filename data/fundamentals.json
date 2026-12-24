@@ -12226,5 +12226,25 @@
 "rev_ttm_cr": 748.3275776,
 "sector": "Consumer Cyclical",
 "industry": "Packaging & Containers"
+},
+"CARLINDIA.NS": {
+"updated": "2026-12-24",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 8708.7898624,
+"sector": "Consumer Defensive",
+"industry": "Beverages - Brewers"
+},
+"SBILIFE.NS": {
+"updated": "2026-12-24",
+"v": 2,
+"fin_currency": "INR",
+"name": "SBI Life Insurance Company Limited",
+"mcap_cr": 174551.7150208,
+"rev_ttm_cr": 122919.0332416,
+"sector": "Financial Services",
+"industry": "Insurance - Life"
 }
 }
