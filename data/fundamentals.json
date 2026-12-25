@@ -530,11 +530,11 @@
 "industry": "Textile Manufacturing"
 },
 "AMBER.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Amber Enterprises India Limited",
-"mcap_cr": 23175.4481664,
+"mcap_cr": 22384.8153088,
 "rev_ttm_cr": 13605.228544,
 "sector": "Consumer Cyclical",
 "industry": "Furnishings, Fixtures & Appliances"
@@ -1230,11 +1230,11 @@
 "industry": "Pollution & Treatment Controls"
 },
 "BANSALWIRE.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bansal Wire Industries Limited",
-"mcap_cr": 3918.5956864,
+"mcap_cr": 4285.7193472,
 "rev_ttm_cr": 4641.5261696,
 "sector": "Basic Materials",
 "industry": "Steel"
@@ -1470,11 +1470,11 @@
 "industry": "Building Materials"
 },
 "BLACKBUCK.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "BlackBuck Limited",
-"mcap_cr": 9670.6019328,
+"mcap_cr": 9740.382208,
 "rev_ttm_cr": 796.715008,
 "sector": "Technology",
 "industry": "Software - Application"
@@ -1580,11 +1580,11 @@
 "industry": "Solar"
 },
 "BOSCHLTD.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Bosch Limited",
-"mcap_cr": null,
+"mcap_cr": 171077.3764096,
 "rev_ttm_cr": 22773.2996096,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
@@ -2060,11 +2060,11 @@
 "industry": "Electrical Equipment & Parts"
 },
 "COROMANDEL.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Coromandel International Limited",
-"mcap_cr": 60400.402432,
+"mcap_cr": 61039.6012544,
 "rev_ttm_cr": 33242.0087808,
 "sector": "Basic Materials",
 "industry": "Agricultural Inputs"
@@ -3050,11 +3050,11 @@
 "industry": "Specialty Chemicals"
 },
 "FINOPB.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Fino Payments Bank Limited",
-"mcap_cr": 933.2943872,
+"mcap_cr": 901.837824,
 "rev_ttm_cr": 1230.8672512,
 "sector": "Financial Services",
 "industry": "Banks - Regional"
@@ -4290,11 +4290,11 @@
 "industry": "Real Estate Services"
 },
 "INDOAMIN.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indo Amines Limited",
-"mcap_cr": 787.8653952,
+"mcap_cr": 811.3837568,
 "rev_ttm_cr": 1354.7339776,
 "sector": "Basic Materials",
 "industry": "Chemicals"
@@ -5858,11 +5858,11 @@
 "industry": "Electrical Equipment & Parts"
 },
 "MARUTI.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Maruti Suzuki India Limited",
-"mcap_cr": 425701.0679808,
+"mcap_cr": 415986.0375552,
 "rev_ttm_cr": 208191.8943232,
 "sector": "Consumer Cyclical",
 "industry": "Auto Manufacturers"
@@ -6528,11 +6528,11 @@
 "industry": "Education & Training Services"
 },
 "NIITMTS.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "NIIT Learning Systems Limited",
-"mcap_cr": 2393.3708288,
+"mcap_cr": 2539.6840448,
 "rev_ttm_cr": 2118.571008,
 "sector": "Consumer Defensive",
 "industry": "Education & Training Services"
@@ -6678,11 +6678,11 @@
 "industry": "Software - Application"
 },
 "NURECA.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Nureca Limited",
-"mcap_cr": 275.958272,
+"mcap_cr": 273.1086848,
 "rev_ttm_cr": 173.9160064,
 "sector": "Healthcare",
 "industry": "Medical Devices"
@@ -7008,11 +7008,11 @@
 "industry": "Medical Care Facilities"
 },
 "PARKHOTELS.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Apeejay Surrendra Park Hotels Limited",
-"mcap_cr": 2155.0798848,
+"mcap_cr": 2134.8093952,
 "rev_ttm_cr": 730.2199808,
 "sector": "Consumer Cyclical",
 "industry": "Lodging"
@@ -9068,21 +9068,21 @@
 "industry": "Specialty Chemicals"
 },
 "SULA.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Sula Vineyards Limited",
-"mcap_cr": 1086.3291392,
+"mcap_cr": 1083.9647232,
 "rev_ttm_cr": 563.7300224,
 "sector": "Consumer Defensive",
 "industry": "Beverages - Wineries & Distilleries"
 },
 "SUNDRMFAST.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Sundram Fasteners Limited",
-"mcap_cr": 21103.1916544,
+"mcap_cr": 21185.142784,
 "rev_ttm_cr": 7064.9798656,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
@@ -10558,27 +10558,27 @@
 "industry": null
 },
 "UGROCAP.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "UGRO Capital Limited",
-"mcap_cr": 1265.3024256,
+"mcap_cr": 1190.6991104,
 "rev_ttm_cr": 865.7941504,
 "sector": "Financial Services",
 "industry": "Credit Services"
 },
 "ANUHPHR.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Anuh Pharma Limited",
-"mcap_cr": 786.0568576,
+"mcap_cr": 771.9251968,
 "rev_ttm_cr": 778.3471104,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "CORONA.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "CORONA Remedies Limited",
@@ -10588,27 +10588,27 @@
 "industry": "Drug Manufacturers - General"
 },
 "FUSIONCX.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Fusion CX Limited",
-"mcap_cr": 4114.991104,
+"mcap_cr": 4103.442432,
 "rev_ttm_cr": 1990.489088,
 "sector": "Industrials",
 "industry": "Specialty Business Services"
 },
 "HDFIRE.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "HD Fire Protect Limited",
-"mcap_cr": 5536.3919872,
+"mcap_cr": 5431.2542208,
 "rev_ttm_cr": 489.281024,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery"
 },
 "HTEL.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "HY-TECH ENGINEERS LIMITED",
@@ -10618,71 +10618,71 @@
 "industry": "Specialty Industrial Machinery"
 },
 "INDOTHAI.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Indo Thai Securities Limited",
-"mcap_cr": 311.1070464,
+"mcap_cr": 290.1186048,
 "rev_ttm_cr": 78.6225024,
 "sector": "Financial Services",
 "industry": "Capital Markets"
 },
 "JAICORPLTD.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jai Corp Limited",
-"mcap_cr": 1425.627136,
+"mcap_cr": 1386.1385216,
 "rev_ttm_cr": 626.1246976,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
 },
 "KSHINTL.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "KSH International Limited",
-"mcap_cr": 7076.012032,
+"mcap_cr": 7934.2444544,
 "rev_ttm_cr": 4320.0,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
 },
 "SHREECEM.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Shree Cement Limited",
-"mcap_cr": 83743.4146816,
+"mcap_cr": 79359.606784,
 "rev_ttm_cr": 23031.1591936,
 "sector": "Basic Materials",
 "industry": "Building Materials"
 },
 "ZYDUSLIFE.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Zydus Lifesciences Limited",
-"mcap_cr": 133725.356032,
+"mcap_cr": 130692.939776,
 "rev_ttm_cr": 30378.098688,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "SMT.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Sahajanand Medical Technologies Limited",
-"mcap_cr": 5519.4198016,
+"mcap_cr": 6644.649984,
 "rev_ttm_cr": 1355.2104448,
 "sector": "Healthcare",
 "industry": "Medical Devices"
 },
 "ZETWERK.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Zetwerk Manufacturing Businesses Limited",
-"mcap_cr": 40626.5331712,
+"mcap_cr": 41519.4054656,
 "rev_ttm_cr": 18091.8616064,
 "sector": "Industrials",
 "industry": "Metal Fabrication"
@@ -10838,41 +10838,41 @@
 "industry": "Information Technology Services"
 },
 "GODREJIND.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Godrej Industries Limited",
-"mcap_cr": 36029.5858176,
+"mcap_cr": 35510.8356096,
 "rev_ttm_cr": 26962.1100544,
 "sector": "Industrials",
 "industry": "Conglomerates"
 },
 "NETWORK18.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Network18 Media & Investments Limited",
-"mcap_cr": 3620.2790912,
+"mcap_cr": 3768.5497856,
 "rev_ttm_cr": 2216.0799744,
 "sector": "Communication Services",
 "industry": "Entertainment"
 },
 "VMART.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "V-Mart Retail Limited",
-"mcap_cr": 6011.4202624,
+"mcap_cr": 5771.8706176,
 "rev_ttm_cr": 4139.0698496,
 "sector": "Consumer Cyclical",
 "industry": "Department Stores"
 },
 "WANBURY.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Wanbury Limited",
-"mcap_cr": 591.7803008,
+"mcap_cr": 588.2486272,
 "rev_ttm_cr": 675.5192832,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
@@ -11158,71 +11158,71 @@
 "industry": "Auto Parts"
 },
 "ASTRAL.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Astral Limited",
-"mcap_cr": 32952.631296,
+"mcap_cr": 30411.2009216,
 "rev_ttm_cr": 7196.3000832,
 "sector": "Industrials",
 "industry": "Building Products & Equipment"
 },
 "BAHETI.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Baheti Recycling Industries Limited",
-"mcap_cr": 816.947968,
+"mcap_cr": 767.7953024,
 "rev_ttm_cr": 938.1900288,
 "sector": "Basic Materials",
 "industry": "Aluminum"
 },
 "SRTL.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Shree Ram Twistex Limited",
-"mcap_cr": 145.628928,
+"mcap_cr": 150.6258048,
 "rev_ttm_cr": 302.3673088,
 "sector": "Consumer Cyclical",
 "industry": "Textile Manufacturing"
 },
 "BAIDFIN.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Baid Finserv Limited",
-"mcap_cr": 155.2843392,
+"mcap_cr": 150.5836544,
 "rev_ttm_cr": 59.7918016,
 "sector": "Financial Services",
 "industry": "Credit Services"
 },
 "JAYBARMARU.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Jay Bharat Maruti Limited",
-"mcap_cr": 1285.685248,
+"mcap_cr": 1178.3012352,
 "rev_ttm_cr": 2861.7254912,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
 },
 "MARALOVER.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Maral Overseas Limited",
-"mcap_cr": 224.5582848,
+"mcap_cr": 221.0300928,
 "rev_ttm_cr": 1070.1852672,
 "sector": "Consumer Cyclical",
 "industry": "Textile Manufacturing"
 },
 "SIRCA.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Sirca Paints India Limited",
-"mcap_cr": 2273.8976768,
+"mcap_cr": 2228.6360576,
 "rev_ttm_cr": 537.2813824,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -11298,41 +11298,41 @@
 "industry": "Furnishings, Fixtures & Appliances"
 },
 "GUJALKALI.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Gujarat Alkalies and Chemicals Limited",
-"mcap_cr": 4046.374912,
+"mcap_cr": 4122.0145152,
 "rev_ttm_cr": 4772.1742336,
 "sector": "Basic Materials",
 "industry": "Chemicals"
 },
 "PRIMESECU.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Prime Securities Limited",
-"mcap_cr": 1032.365056,
+"mcap_cr": 1023.1809024,
 "rev_ttm_cr": 125.5100032,
 "sector": "Financial Services",
 "industry": "Capital Markets"
 },
 "SPARC.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Sun Pharma Advanced Research Company Limited",
-"mcap_cr": 5784.2733056,
+"mcap_cr": 5327.0216704,
 "rev_ttm_cr": 1931.618304,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
 "PASUPTAC.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Pasupati Acrylon Limited",
-"mcap_cr": 536.581376,
+"mcap_cr": 520.0026112,
 "rev_ttm_cr": 1026.8577792,
 "sector": "Consumer Cyclical",
 "industry": "Textile Manufacturing"
@@ -11568,11 +11568,11 @@
 "industry": "Conglomerates"
 },
 "JKSHAH.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "J.K. Shah Commerce Education Limited",
-"mcap_cr": 1500.7741952,
+"mcap_cr": 1486.2982144,
 "rev_ttm_cr": null,
 "sector": "Consumer Defensive",
 "industry": "Education & Training Services"
@@ -11678,7 +11678,7 @@
 "industry": "Medical Care Facilities"
 },
 "CRYSTALCP.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "CRYSTAL CROP PROTECTION L",
@@ -11688,11 +11688,11 @@
 "industry": "Agricultural Inputs"
 },
 "MUTHOOTCAP.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Muthoot Capital Services Limited",
-"mcap_cr": 313.27616,
+"mcap_cr": 303.933952,
 "rev_ttm_cr": 320.0624128,
 "sector": "Financial Services",
 "industry": "Credit Services"
@@ -11958,31 +11958,31 @@
 "industry": null
 },
 "INTEGRIS.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "INTEGRIS MEDTECH LIMITED",
-"mcap_cr": 5888.9814016,
+"mcap_cr": 6763.3721344,
 "rev_ttm_cr": 2828.6500864,
 "sector": "Healthcare",
 "industry": "Medical Devices"
 },
 "RUBICON.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "Rubicon Research Limited",
-"mcap_cr": 36393.7726464,
+"mcap_cr": 34741.6920064,
 "rev_ttm_cr": 2100.1650176,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - General"
 },
 "TMCINDIA.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "TMC TRANSFORMERS INDIA L",
-"mcap_cr": 6230.75328,
+"mcap_cr": 5961.8881536,
 "rev_ttm_cr": 417.2349952,
 "sector": "Industrials",
 "industry": "Electrical Equipment & Parts"
@@ -12098,21 +12098,21 @@
 "industry": "Banks - Regional"
 },
 "ATOMBERG.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
-"name": null,
-"mcap_cr": null,
-"rev_ttm_cr": 1293.7669632,
+"name": "ATOMBERG TECHNOLOGIES LTD",
+"mcap_cr": 9467.6770816,
+"rev_ttm_cr": 1605.5220224,
 "sector": "Technology",
 "industry": "Consumer Electronics"
 },
 "PCBL.NS": {
-"updated": "2026-12-18",
+"updated": "2026-12-25",
 "v": 2,
 "fin_currency": "INR",
 "name": "PCBL Chemical Limited",
-"mcap_cr": 9818.8591104,
+"mcap_cr": 9631.9643648,
 "rev_ttm_cr": 8859.4997248,
 "sector": "Basic Materials",
 "industry": "Specialty Chemicals"
@@ -12246,5 +12246,15 @@
 "rev_ttm_cr": 122919.0332416,
 "sector": "Financial Services",
 "industry": "Insurance - Life"
+},
+"PRICOLLTD.NS": {
+"updated": "2026-12-25",
+"v": 2,
+"fin_currency": "INR",
+"name": "Pricol Limited",
+"mcap_cr": null,
+"rev_ttm_cr": 4600.3601408,
+"sector": "Consumer Cyclical",
+"industry": "Auto Parts"
 }
 }
