@@ -12256,5 +12256,15 @@
 "rev_ttm_cr": 4600.3601408,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
+},
+"APPLCONTNR.NS": {
+"updated": "2026-12-25",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": 1456.9647104,
+"rev_ttm_cr": 120.9904,
+"sector": "Industrials",
+"industry": "Specialty Industrial Machinery"
 }
 }
