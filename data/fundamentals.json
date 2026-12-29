@@ -7308,12 +7308,12 @@
 "industry": "Auto Parts"
 },
 "PPLPHARMA.NS": {
-"updated": "2026-10-21",
+"updated": "2026-12-29",
 "v": 2,
 "fin_currency": "INR",
 "name": "Piramal Pharma Limited",
-"mcap_cr": 25763.659776,
-"rev_ttm_cr": 9205.2897792,
+"mcap_cr": 35785.7132544,
+"rev_ttm_cr": 9778.6200064,
 "sector": "Healthcare",
 "industry": "Drug Manufacturers - Specialty & Generic"
 },
@@ -12296,5 +12296,15 @@
 "rev_ttm_cr": 1328.0079872,
 "sector": "Industrials",
 "industry": "Staffing & Employment Services"
+},
+"GABRIEL.NS": {
+"updated": "2026-12-29",
+"v": 2,
+"fin_currency": "INR",
+"name": "Gabriel India Limited",
+"mcap_cr": 28375.2792064,
+"rev_ttm_cr": 5157.9301888,
+"sector": "Consumer Cyclical",
+"industry": "Auto Parts"
 }
 }
