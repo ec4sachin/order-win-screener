@@ -12286,5 +12286,15 @@
 "rev_ttm_cr": 2176.8609792,
 "sector": "Technology",
 "industry": "Computer Hardware"
+},
+"SPECTSTM.NS": {
+"updated": "2026-12-29",
+"v": 2,
+"fin_currency": "INR",
+"name": "Spectrum Talent Management Limited",
+"mcap_cr": 118.3521152,
+"rev_ttm_cr": 1328.0079872,
+"sector": "Industrials",
+"industry": "Staffing & Employment Services"
 }
 }
