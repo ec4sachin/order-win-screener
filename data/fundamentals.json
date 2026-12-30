@@ -10428,11 +10428,11 @@
 "industry": "Travel Services"
 },
 "YESBANK.NS": {
-"updated": "2026-10-21",
+"updated": "2026-12-30",
 "v": 2,
 "fin_currency": "INR",
 "name": "Yes Bank Limited",
-"mcap_cr": 52985.9182592,
+"mcap_cr": 69126.3504384,
 "rev_ttm_cr": 17134.6345984,
 "sector": "Financial Services",
 "industry": "Banks - Regional"
@@ -12306,5 +12306,55 @@
 "rev_ttm_cr": 5157.9301888,
 "sector": "Consumer Cyclical",
 "industry": "Auto Parts"
+},
+"CSBBANK.NS": {
+"updated": "2026-12-30",
+"v": 2,
+"fin_currency": "INR",
+"name": "CSB Bank Limited",
+"mcap_cr": 4631.0109184,
+"rev_ttm_cr": 2801.9765248,
+"sector": "Financial Services",
+"industry": "Banks - Regional"
+},
+"JPPOWER.NS": {
+"updated": "2026-12-30",
+"v": 2,
+"fin_currency": "INR",
+"name": "Jaiprakash Power Ventures Limited",
+"mcap_cr": 7045.3559296,
+"rev_ttm_cr": 5778.1501952,
+"sector": "Utilities",
+"industry": "Utilities - Independent Power Producers"
+},
+"KBUILD.NS": {
+"updated": "2026-12-30",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 255.8139904,
+"sector": "Industrials",
+"industry": "Engineering & Construction"
+},
+"SDE.NS": {
+"updated": "2026-12-30",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 254.5880064,
+"sector": "Industrials",
+"industry": "Aerospace & Defense"
+},
+"SUPREET.NS": {
+"updated": "2026-12-30",
+"v": 2,
+"fin_currency": "INR",
+"name": null,
+"mcap_cr": null,
+"rev_ttm_cr": 407.2900096,
+"sector": "Basic Materials",
+"industry": "Specialty Chemicals"
 }
 }
