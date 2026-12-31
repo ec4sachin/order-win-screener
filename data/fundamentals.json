@@ -5318,12 +5318,12 @@
 "industry": "Specialty Industrial Machinery"
 },
 "KSCL.NS": {
-"updated": "2026-10-20",
+"updated": "2026-12-31",
 "v": 2,
 "fin_currency": "INR",
 "name": "Kaveri Seed Company Limited",
-"mcap_cr": 3734.6603008,
-"rev_ttm_cr": 1278.7339264,
+"mcap_cr": 3966.1305856,
+"rev_ttm_cr": 1303.968256,
 "sector": "Basic Materials",
 "industry": "Agricultural Inputs"
 },
@@ -9608,12 +9608,12 @@
 "industry": "Auto Manufacturers"
 },
 "TMPV.NS": {
-"updated": "2026-10-21",
+"updated": "2026-12-31",
 "v": 2,
 "fin_currency": "INR",
 "name": "Tata Motors Passenger Vehicles Limited",
-"mcap_cr": 102387.1811584,
-"rev_ttm_cr": 347338.9912064,
+"mcap_cr": 90750.222336,
+"rev_ttm_cr": 371910.0104704,
 "sector": "Consumer Cyclical",
 "industry": "Auto Manufacturers"
 },
@@ -12366,5 +12366,35 @@
 "rev_ttm_cr": 7105.7096704,
 "sector": "Energy",
 "industry": "Thermal Coal"
+},
+"AEGISVOPAK.NS": {
+"updated": "2026-12-31",
+"v": 2,
+"fin_currency": "INR",
+"name": "Aegis Vopak Terminals Limited",
+"mcap_cr": 34541.6368128,
+"rev_ttm_cr": 989.6482816,
+"sector": "Energy",
+"industry": "Oil & Gas Equipment & Services"
+},
+"ANANDRATHI.NS": {
+"updated": "2026-12-31",
+"v": 2,
+"fin_currency": "INR",
+"name": "Anand Rathi Wealth Limited",
+"mcap_cr": 41344.2736128,
+"rev_ttm_cr": 1450.8044288,
+"sector": "Financial Services",
+"industry": "Asset Management"
+},
+"CPCAP.NS": {
+"updated": "2026-12-31",
+"v": 2,
+"fin_currency": "INR",
+"name": "CP Capital Limited",
+"mcap_cr": 245.7957632,
+"rev_ttm_cr": 99.8121024,
+"sector": "Financial Services",
+"industry": "Credit Services"
 }
 }
