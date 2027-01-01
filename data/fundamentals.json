@@ -12396,5 +12396,15 @@
 "rev_ttm_cr": 99.8121024,
 "sector": "Financial Services",
 "industry": "Credit Services"
+},
+"WORTHPERI.NS": {
+"updated": "2027-01-01",
+"v": 2,
+"fin_currency": "INR",
+"name": "Worth Peripherals Limited",
+"mcap_cr": 212.9062656,
+"rev_ttm_cr": 321.926912,
+"sector": "Consumer Cyclical",
+"industry": "Packaging & Containers"
 }
 }
